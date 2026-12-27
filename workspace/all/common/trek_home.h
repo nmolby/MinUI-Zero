@@ -379,4 +379,37 @@ static inline void Trek_drawWelcome(SDL_Surface* screen, const char* assetDir,
 	Trek_text(screen, theme->small, skipHint, 620 - kw, 438, kw + 8, trekGold);
 }
 
+static inline void Trek_drawPowerOff(SDL_Surface* screen, const char* assetDir,
+	const char* title, const char* badge, const char* headline, const char* sub,
+	SDL_Color accent) {
+	const TrekTheme* theme = Trek_theme(assetDir);
+	Trek_lcarsFrame(screen, theme, title, badge, accent);
+
+	SDL_Rect card = {58, 118, 558, 256};
+	Trek_roundRect(screen, card, 14, trekPanel);
+	Trek_roundOutline(screen, card, 14, trekLine, 1);
+	Trek_roundRect(screen, (SDL_Rect){card.x + 6, card.y + 18, 8, card.h - 36}, 4, accent);
+
+	int hw = 0, hh = 0;
+	TTF_SizeUTF8(theme->display, headline, &hw, &hh);
+	Trek_text(screen, theme->display, headline, card.x + (card.w - hw) / 2, card.y + 62, hw + 20, accent);
+
+	int sw = 0, sh = 0;
+	TTF_SizeUTF8(theme->small, sub, &sw, &sh);
+	Trek_text(screen, theme->small, sub, card.x + (card.w - sw) / 2, card.y + 140, sw + 16, trekMuted);
+
+	// 12-segment horizontal status bar
+	const int segments = 12;
+	const int barX = card.x + 118;
+	const int barY = card.y + 188;
+	const int barW = card.w - 236;
+	const int gap = 5;
+	const int segW = (barW - gap * (segments - 1)) / segments;
+	for (int i = 0; i < segments; i++) {
+		Trek_roundRect(screen, (SDL_Rect){barX + i * (segW + gap), barY, segW, 12}, 3, accent);
+	}
+
+	Trek_text(screen, theme->small, "STARFLEET OS", 58, 438, 200, trekMuted);
+}
+
 #endif

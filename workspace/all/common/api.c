@@ -2973,6 +2973,9 @@ void PWR_enableSleep(void) {
 void PWR_disablePowerOff(void) {
 	pwr.can_poweroff = 0;
 }
+#if defined(USE_SDL2) && defined(GOV_PLATFORM_H700)
+#include "trek_home.h"
+#endif
 void PWR_powerOff(void) {
 	if (pwr.can_poweroff) {
 		
@@ -2995,6 +2998,27 @@ void PWR_powerOff(void) {
 		
 		// TODO: for some reason screen's dimensions end up being 0x0 in GFX_blitMessage...
 		PLAT_clearVideo(gfx.screen);
+#if defined(USE_SDL2) && defined(GOV_PLATFORM_H700)
+		if (gfx.screen->w == 640 && gfx.screen->h == 480 &&
+			(exists(SDCARD_PATH "/trek-menu") || exists(SDCARD_PATH "/trek-menu.txt"))) {
+			int saved = exists(AUTO_RESUME_PATH);
+			if (pwr.battery_empty)
+				Trek_drawPowerOff(gfx.screen, RES_PATH "/trek", "POWER STATUS", "DEPLETED",
+					"POWER CRITICAL",
+					saved ? "QUICKSAVE CREATED  ·  CONNECT EXTERNAL POWER" : "CONNECT EXTERNAL POWER  ·  SHUTTING DOWN",
+					trekCrimson);
+			else if (saved)
+				Trek_drawPowerOff(gfx.screen, RES_PATH "/trek", "SHUTTING DOWN", "SAVED",
+					"QUICKSAVE CREATED",
+					"STATE RECORDED  ·  POWERING OFF",
+					trekCyan);
+			else
+				Trek_drawPowerOff(gfx.screen, RES_PATH "/trek", "SHUTTING DOWN", "STANDBY",
+					"POWERING OFF",
+					"DISCONNECTING SYSTEMS  ·  SAFE TO POWER DOWN",
+					trekGold);
+		} else
+#endif
 		GFX_blitMessage(font.large, msg, gfx.screen,&(SDL_Rect){0,0,gfx.screen->w,gfx.screen->h}); //, NULL);
 		GFX_flip(gfx.screen);
 		PLAT_powerOff();
