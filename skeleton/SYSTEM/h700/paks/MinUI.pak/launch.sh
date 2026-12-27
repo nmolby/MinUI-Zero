@@ -371,8 +371,10 @@ while : ; do
 		echo "game exited rc=$?" >> "$LOG"
 		apply_volume   # ...nor back into the menu if the game was killed while muted
 		[ -f /tmp/poweroff ] && { echo "poweroff requested (in-game)" >> "$LOG"; power_off; }
-		echo "$(date +'%F %T')" > "$DATETIME_PATH"
-		sync
+		case "$CMD" in
+			*Encyclopedia.pak*) ;;
+			*) echo "$(date +'%F %T')" > "$DATETIME_PATH"; sync ;;
+		esac
 	elif [ "$RC" = "0" ]; then
 		echo "clean exit, power off" >> "$LOG"
 		power_off

@@ -22,10 +22,17 @@ SDL?=SDL
 TARGET = minui
 INCDIR = -I. -I../common/ -I../../$(PLATFORM)/platform/
 SOURCE = $(TARGET).c ../common/scaler.c ../common/utils.c ../common/api.c ../../$(PLATFORM)/platform/platform.c
+ifeq ($(PLATFORM),h700)
+ifneq (,$(wildcard ../encyclopedia/build/catalog.h))
+INCDIR += -I../encyclopedia/build
+SOURCE += ../encyclopedia/encyclopedia.c
+EXTRA_CFLAGS += -DTREK_EMBEDDED
+endif
+endif
 
 CC = $(CROSS_COMPILE)gcc
 CFLAGS   = $(ARCH) -fomit-frame-pointer
-CFLAGS  += $(INCDIR) -DPLATFORM=\"$(PLATFORM)\" -DUSE_$(SDL) -Ofast -std=gnu99
+CFLAGS  += $(INCDIR) -DPLATFORM=\"$(PLATFORM)\" -DUSE_$(SDL) $(EXTRA_CFLAGS) -Ofast -std=gnu99
 LDFLAGS	 = -ldl -lmsettings $(LIBS) -l$(SDL) -l$(SDL)_image -l$(SDL)_ttf -lpthread -lm -lz
 
 PRODUCT= build/$(PLATFORM)/$(TARGET).elf

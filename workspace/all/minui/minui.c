@@ -15,6 +15,11 @@
 #include "defines.h"
 #include "api.h"
 #include "utils.h"
+#if defined(USE_SDL2)
+#define TREK_SOUND_IMPL
+#include "trek_home.h"
+#include "trek_sound.h"
+#endif
 
 ///////////////////////////////////////
 
@@ -323,6 +328,71 @@ static void Directory_index(Directory* self) {
 }
 
 #define SETTINGS_LAUNCH_PATH PAKS_PATH "/Settings.pak/launch.sh"
+#define ENCYCLOPEDIA_PAK_PATH PAKS_PATH "/Encyclopedia.pak"
+#define MISSIONS_COLLECTION_PATH COLLECTIONS_PATH "/Missions.txt"
+#if defined(USE_SDL2) && defined(TREK_EMBEDDED)
+extern int Encyclopedia_run(SDL_Surface* screen, const char* imageDir);
+#endif
+
+static int drawTrekHome(SDL_Surface* screen, const Directory* dir) {
+#if defined(USE_SDL2)
+	if (screen->w != 640 || screen->h != 480) return 0;
+
+	if (dir->entries->count == 2 && exactMatch(dir->path, SDCARD_PATH)) {
+		const Entry* encyclopedia = dir->entries->items[0];
+		const Entry* missions = dir->entries->items[1];
+		if (exactMatch(encyclopedia->path, ENCYCLOPEDIA_PAK_PATH) &&
+			exactMatch(missions->path, MISSIONS_COLLECTION_PATH)) {
+			Trek_drawHome(screen, dir->selected, RES_PATH "/trek");
+			Trek_drawBatteryBadge(screen, Trek_theme(RES_PATH "/trek"),
+				58, 439, PLAT_getChargePercent(), PWR_isCharging());
+			return 1;
+		}
+	}
+
+	if (exactMatch(dir->path, MISSIONS_COLLECTION_PATH) && flagExists(SDCARD_PATH "/trek-menu")) {
+		const TrekTheme* theme = Trek_theme(RES_PATH "/trek");
+		int count = dir->entries->count;
+		char badge[32];
+		snprintf(badge, sizeof(badge), count == 1 ? "1 GAME" : "%d GAMES", count);
+		Trek_lcarsFrame(screen, theme, "MISSIONS", badge, trekCyan);
+		if (count <= 0) {
+			SDL_Rect card = {58, 108, 558, 126};
+			Trek_roundRect(screen, card, 12, trekPanel);
+			Trek_roundOutline(screen, card, 12, trekLine, 1);
+			Trek_roundRect(screen, (SDL_Rect){card.x + 3, card.y + 14, 6, card.h - 28}, 3, trekCyan);
+			Trek_text(screen, theme->body,
+				"Add game files to your SD card to launch them here.",
+				82, 140, 514, trekWhite);
+		} else {
+			int per_page = 8;
+			int start = (dir->selected / per_page) * per_page;
+			int end = MIN(start + per_page, count);
+			for (int i = start; i < end; i++) {
+				const Entry* entry = dir->entries->items[i];
+				int active = (i == dir->selected);
+				SDL_Rect area = {58, 86 + (i - start) * 42, 558, 36};
+				Trek_roundRect(screen, area, 8, active ? trekSelection : trekPanel);
+				if (active) {
+					Trek_roundOutline(screen, area, 8, trekCyan, 1);
+					Trek_roundRect(screen, (SDL_Rect){area.x + 3, area.y + 7, 5, area.h - 14}, 2, trekCyan);
+				}
+				char clipped[256];
+				GFX_truncateText(theme->body, entry->name, clipped, area.w - 38, 0);
+				Trek_text(screen, theme->body, clipped, area.x + 18, area.y + 3, area.w - 38,
+					active ? trekWhite : trekMuted);
+			}
+		}
+		Trek_text(screen, theme->small, "B  BACK", 58, 438, 160, trekWhite);
+		Trek_drawBatteryBadge(screen, theme,
+			250, 439, PLAT_getChargePercent(), PWR_isCharging());
+		if (count > 0)
+			Trek_text(screen, theme->small, "A  PLAY", 548, 438, 72, trekGold);
+		return 1;
+	}
+#endif
+	return 0;
+}
 
 static Array* getRoot(void);
 static Array* getRecents(void);
@@ -765,6 +835,12 @@ static int hasRoms(char* dir_name) {
 }
 static Array* getRoot(void) {
 	Array* root = Array_new();
+	// Only the optional gift overlay supplies this Pak and the card-root flag.
+	if (flagExists(SDCARD_PATH "/trek-menu") && exists(ENCYCLOPEDIA_PAK_PATH "/launch.sh")) {
+		Array_push(root, Entry_new(ENCYCLOPEDIA_PAK_PATH, ENTRY_PAK));
+		Array_push(root, Entry_new(MISSIONS_COLLECTION_PATH, ENTRY_DIR));
+		return root;
+	}
 
 	int focus_mode = flagExists(FOCUS_PATH);
 	if (focus_mode) {
@@ -1659,6 +1735,15 @@ static void ChargingScreen(SDL_Surface* screen) {
 			// — tg5040 hardware detail sitting in shared menu code — so it was correct on the
 			// Brick and rendered "..." on every other device. -1 means "no reading available".
 			int pct = PLAT_getChargePercent();
+#if defined(USE_SDL2)
+			if (screen->w == 640 && screen->h == 480 && flagExists(SDCARD_PATH "/trek-menu")) {
+				Trek_drawCharging(screen, RES_PATH "/trek", pct);
+				GFX_flip(screen);
+				rendered_at = now;
+				SDL_Delay(100);
+				continue;
+			}
+#endif
 			GFX_clear(screen);
 			char msg[16];
 			if (pct>=0) snprintf(msg, sizeof(msg), "%d%%", pct);
@@ -1749,6 +1834,31 @@ int main (int argc, char *argv[]) {
 	int show_clear = 0; // 1=confirmation, 2=write error
 	int show_setting = 0; // 1=brightness,2=volume
 	int was_online = PLAT_isOnline();
+#if defined(USE_SDL2)
+	int trek_audio = screen->w == 640 && screen->h == 480 && flagExists(SDCARD_PATH "/trek-menu");
+	if (trek_audio && access("/tmp/trek-welcomed", F_OK) != 0) {
+		FILE* mark = fopen("/tmp/trek-welcomed", "w");
+		if (mark) fclose(mark);
+		if (GetVolume() > 0) TrekSound_play(RES_PATH "/trek", TREK_SOUND_BOOT);
+		uint32_t start = SDL_GetTicks();
+		const uint32_t duration = 2200;
+		int last_pct = -1;
+		while (1) {
+			PAD_poll();
+			if (PAD_anyJustPressed()) break;
+			uint32_t elapsed = SDL_GetTicks() - start;
+			int pct = (elapsed >= duration) ? 100 : (int)(elapsed * 100 / duration);
+			if (pct != last_pct) {
+				Trek_drawWelcome(screen, RES_PATH "/trek", "WELCOME, BOB", pct);
+				GFX_flip(screen);
+				last_pct = pct;
+			}
+			if (elapsed >= duration) break;
+			SDL_Delay(16);
+		}
+		PAD_reset();
+	}
+#endif
 	
 	if (boot_timing) LOG_info("- loop start: %lu\n", SDL_GetTicks() - main_begin);
 	while (!quit) {
@@ -1760,7 +1870,12 @@ int main (int argc, char *argv[]) {
 		int selected = top->selected;
 		int total = top->entries->count;
 		
+#if defined(USE_SDL2)
+		if (trek_audio) TrekSound_idle();
+		PWR_update(&dirty, &show_setting, trek_audio ? TrekSound_close : NULL, NULL);
+#else
 		PWR_update(&dirty, &show_setting, NULL, NULL);
+#endif
 
 		// charging screen: 30s of no input while on the charger
 		{
@@ -1928,6 +2043,10 @@ int main (int argc, char *argv[]) {
 			if (selected!=top->selected) {
 				top->selected = selected;
 				dirty = 1;
+#if defined(USE_SDL2)
+				if (trek_audio && !show_setting && GetVolume() > 0)
+					TrekSound_play(RES_PATH "/trek", TREK_SOUND_MOVE);
+#endif
 			}
 	
 			if (dirty && total>0) readyResume(top->entries->items[top->selected]);
@@ -1955,35 +2074,60 @@ int main (int argc, char *argv[]) {
 				}
 			}
 			else if (total>0 && PAD_justPressed(BTN_A)) {
-				Entry_open(top->entries->items[top->selected]);
+				Entry* selected_entry = top->entries->items[top->selected];
+#if defined(USE_SDL2) && defined(TREK_EMBEDDED)
+				if (exactMatch(selected_entry->path, ENCYCLOPEDIA_PAK_PATH)) {
+					if (trek_audio && !show_setting && GetVolume() > 0)
+						TrekSound_play(RES_PATH "/trek", TREK_SOUND_OPEN);
+					Encyclopedia_run(screen, ENCYCLOPEDIA_PAK_PATH "/portraits");
+					if (trek_audio && !show_setting && GetVolume() > 0)
+						TrekSound_play(RES_PATH "/trek", TREK_SOUND_BACK);
+					dirty = 1;
+				} else {
+#endif
+				Entry_open(selected_entry);
 				total = top->entries->count;
 				dirty = 1;
+#if defined(USE_SDL2)
+				// Leaving this process hands audio off to the Pak or emulator.
+				if (trek_audio && !quit && !show_setting && GetVolume() > 0)
+					TrekSound_play(RES_PATH "/trek", TREK_SOUND_OPEN);
+#endif
 
 				if (total>0) readyResume(top->entries->items[top->selected]);
+#if defined(USE_SDL2) && defined(TREK_EMBEDDED)
+				}
+#endif
 			}
 			else if (PAD_justPressed(BTN_B) && stack->count>1) {
 				closeDirectory();
 				total = top->entries->count;
 				dirty = 1;
+#if defined(USE_SDL2)
+				if (trek_audio && !show_setting && GetVolume() > 0)
+					TrekSound_play(RES_PATH "/trek", TREK_SOUND_BACK);
+#endif
 				// can_resume = 0;
 				if (total>0) readyResume(top->entries->items[top->selected]);
 			}
 		}
 		
 		if (dirty) {
-			GFX_clear(screen);
-			
+			int trek_home = !show_clear && !show_version && !show_setting && drawTrekHome(screen, top);
 			SDL_Rect artwork_rect = {0};
-			if (!show_version && !show_clear && total > 0) {
-				Entry* entry = top->entries->items[top->selected];
-				SDL_Surface* artwork = GFX_loadArtwork(entry->path, entry->type == ENTRY_ALBUM);
-				int footer = menu_hints || show_setting ? PILL_SIZE : 0;
-				artwork_rect = GFX_blitArtwork(artwork, screen, screen->h - SCALE1(PADDING + footer));
-				SDL_FreeSurface(artwork);
+			int ow = 0;
+			if (!trek_home) {
+				GFX_clear(screen);
+				if (!show_version && !show_clear && total > 0) {
+					Entry* entry = top->entries->items[top->selected];
+					SDL_Surface* artwork = GFX_loadArtwork(entry->path, entry->type == ENTRY_ALBUM);
+					int footer = menu_hints || show_setting ? PILL_SIZE : 0;
+					artwork_rect = GFX_blitArtwork(artwork, screen, screen->h - SCALE1(PADDING + footer));
+					SDL_FreeSurface(artwork);
+				}
+				ow = GFX_blitHardwareGroup(screen, show_setting);
 			}
 
-			int ow = GFX_blitHardwareGroup(screen, show_setting);
-			
 			if (show_clear) {
 				char* message = show_clear==1 ? "Clear Recently Played?\nGames and saves will stay."
 					: "Couldn't clear history.\nPlease check your SD card.";
@@ -2067,7 +2211,7 @@ int main (int argc, char *argv[]) {
 				
 				if (menu_hints) GFX_blitButtonGroup((char*[]){ "B","BACK", NULL }, 0, screen, 1);
 			}
-			else {
+			else if (!trek_home) {
 				// list
 				if (total>0) {
 					// Focus puts playable entries at the root.
@@ -2152,7 +2296,12 @@ int main (int argc, char *argv[]) {
 				}
 				else {
 					// TODO: for some reason screen's dimensions end up being 0x0 in GFX_blitMessage...
-					GFX_blitMessage(font.large, exactMatch(top->path, FAUX_RECENT_PATH) ? "No recently played games" : exactMatch(top->path, FAUX_FAVORITE_PATH) ? "No favorites" : "Empty folder", screen, &(SDL_Rect){0,0,screen->w,screen->h});
+					char* message = "Empty folder";
+					if (exactMatch(top->path, FAUX_RECENT_PATH)) message = "No recently played games";
+					else if (exactMatch(top->path, FAUX_FAVORITE_PATH)) message = "No favorites";
+					else if (exactMatch(top->path, MISSIONS_COLLECTION_PATH) && flagExists(SDCARD_PATH "/trek-menu"))
+						message = "Add game files to your SD card.\nSee the Missions setup guide.";
+					GFX_blitMessage(font.large, message, screen, &(SDL_Rect){0,0,screen->w,screen->h});
 				}
 			
 				// buttons
@@ -2218,6 +2367,9 @@ int main (int argc, char *argv[]) {
 	}
 	
 	if (version) SDL_FreeSurface(version);
+#if defined(USE_SDL2)
+	TrekSound_quit();
+#endif
 
 	Menu_quit();
 	PWR_quit();

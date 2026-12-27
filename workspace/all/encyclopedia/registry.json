@@ -1,0 +1,5272 @@
+[
+  {
+    "name": "Briam",
+    "category": "People",
+    "summary": "Born in 2168 at Krios Prime.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000023232"
+  },
+  {
+    "name": "Buck Bokai",
+    "category": "People",
+    "summary": "Born in 1998 at Marina del Rey, California.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000007271"
+  },
+  {
+    "name": "Clare Raymond",
+    "category": "People",
+    "summary": "Born in 1959 at Indianapolis, Indiana, United States of America. Died in 1994.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000016597"
+  },
+  {
+    "name": "Gary Mitchell",
+    "category": "People",
+    "summary": "Born in 2234 at Eldman. Died in 2265.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000003976"
+  },
+  {
+    "name": "Ishara Yar",
+    "category": "People",
+    "summary": "Born in 2342 at Turkana IV.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000013135"
+  },
+  {
+    "name": "Leah Brahms",
+    "category": "People",
+    "summary": "Born in 2336 at Damascus City, Alpha Delphi IX.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000007283"
+  },
+  {
+    "name": "Lewis Zimmerman",
+    "category": "People",
+    "summary": "Born in 2320 at Grover's Mill, New Jersey, Earth.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000003725"
+  },
+  {
+    "name": "Mardah",
+    "category": "People",
+    "summary": "Born in 2351 at [Bajor.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000010037",
+    "related": [
+      "Bajor"
+    ]
+  },
+  {
+    "name": "Natasha Yar",
+    "category": "People",
+    "summary": "Born in 2337 at Turkana IV. Died in 2364.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000278224"
+  },
+  {
+    "name": "Ro Laren",
+    "category": "People",
+    "summary": "Born in 2340 at Bajor.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000004960",
+    "related": [
+      "Bajor"
+    ]
+  },
+  {
+    "name": "Thomas Raymond",
+    "category": "People",
+    "summary": "Born in 2329 at Indianapolis, Indiana.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000015363"
+  },
+  {
+    "name": "William T. Riker",
+    "category": "People",
+    "summary": "Born in 2335 at Alaska, Earth.",
+    "source": "https://stapi.co/api/v1/rest/character?uid=CHMA0000123073"
+  },
+  {
+    "name": "042",
+    "category": "Ships",
+    "summary": "Registry 042. Vessel class Worker bee.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000245113"
+  },
+  {
+    "name": "208",
+    "category": "Ships",
+    "summary": "Registry 208. Vessel class Jumpship.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174913"
+  },
+  {
+    "name": "Adonis",
+    "category": "Ships",
+    "summary": "Registry NCC-83002. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000272948"
+  },
+  {
+    "name": "Aldara",
+    "category": "Ships",
+    "summary": "Vessel class Galor class. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002998",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Ansel Adams",
+    "category": "Ships",
+    "summary": "Registry 06. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013879"
+  },
+  {
+    "name": "Antares",
+    "category": "Ships",
+    "summary": "Registry NCC-501. Vessel class Antares type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002819"
+  },
+  {
+    "name": "Arctic One",
+    "category": "Ships",
+    "summary": "Vessel class Arctic One type. Operated by Borg Collective.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000036784",
+    "related": [
+      "Borg Collective"
+    ]
+  },
+  {
+    "name": "Armstrong",
+    "category": "Ships",
+    "summary": "Registry 15. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148870"
+  },
+  {
+    "name": "Atlantis",
+    "category": "Ships",
+    "summary": "Registry OV-104. Vessel class Space shuttle orbiter. Operated by National Aeronautics and Space Administration.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000143448"
+  },
+  {
+    "name": "ATW-11",
+    "category": "Ships",
+    "summary": "Registry ATW-11. Vessel class UFP-02 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000276018"
+  },
+  {
+    "name": "Aurora",
+    "category": "Ships",
+    "summary": "Registry NC-17740. Vessel class Class J starship.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008643"
+  },
+  {
+    "name": "BA-36",
+    "category": "Ships",
+    "summary": "Registry BA-36. Vessel class Takayama type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000179994"
+  },
+  {
+    "name": "Bardeen",
+    "category": "Ships",
+    "summary": "Registry 70172. Vessel class Military shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000115443"
+  },
+  {
+    "name": "BCD-31775",
+    "category": "Ships",
+    "summary": "Registry BCD-31775. Vessel class Iyaaran shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000102190"
+  },
+  {
+    "name": "Belak",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Tal Shiar.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008239",
+    "related": [
+      "Tal Shiar",
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Chaffee",
+    "category": "Ships",
+    "summary": "Registry 01. Vessel class Chaffee type shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000028943"
+  },
+  {
+    "name": "Challenger",
+    "category": "Ships",
+    "summary": "Registry OV-099. Vessel class Space shuttle orbiter. Operated by National Aeronautics and Space Administration.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000143445"
+  },
+  {
+    "name": "Chris Pike",
+    "category": "Ships",
+    "summary": "Registry 02. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148863"
+  },
+  {
+    "name": "Clarke",
+    "category": "Ships",
+    "summary": "Registry 05. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148839"
+  },
+  {
+    "name": "Cochrane",
+    "category": "Ships",
+    "summary": "Registry 04. Vessel class Class 2 shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000012877"
+  },
+  {
+    "name": "Coltrane",
+    "category": "Ships",
+    "summary": "Registry NCC-80102. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000270509"
+  },
+  {
+    "name": "Columbia",
+    "category": "Ships",
+    "summary": "Registry NX-02. Vessel class NX class. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000395"
+  },
+  {
+    "name": "Columbus",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>2. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013853"
+  },
+  {
+    "name": "Copernicus",
+    "category": "Ships",
+    "summary": "Registry 3. Vessel class Galileo type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066689"
+  },
+  {
+    "name": "Cousteau",
+    "category": "Ships",
+    "summary": "Registry 10. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148850"
+  },
+  {
+    "name": "CSS Ahuizotl",
+    "category": "Ships",
+    "summary": "Registry NCC-93159. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278284"
+  },
+  {
+    "name": "CSS Cetus",
+    "category": "Ships",
+    "summary": "Registry NCC-93130. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278200"
+  },
+  {
+    "name": "CSS Charybdis",
+    "category": "Ships",
+    "summary": "Registry NCC-93148. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278199"
+  },
+  {
+    "name": "CSS Dougherty",
+    "category": "Ships",
+    "summary": "Registry NCC-75489. Vessel class Nova class. Operated by Confederation Corps.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278517"
+  },
+  {
+    "name": "CSS Hydra",
+    "category": "Ships",
+    "summary": "Registry NCC-93135. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278196"
+  },
+  {
+    "name": "CSS Kappa",
+    "category": "Ships",
+    "summary": "Registry NCC-93154. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278285"
+  },
+  {
+    "name": "CSS La Sirena",
+    "category": "Ships",
+    "summary": "Registry NCC-93131. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278186"
+  },
+  {
+    "name": "CSS Leyton",
+    "category": "Ships",
+    "summary": "Registry NCC-73827. Vessel class Steamrunner class. Operated by Confederation Corps.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278516"
+  },
+  {
+    "name": "CSS Makara",
+    "category": "Ships",
+    "summary": "Registry NCC-93142. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278198"
+  },
+  {
+    "name": "CSS Quinn",
+    "category": "Ships",
+    "summary": "Registry NCC-74536. Vessel class Nova class. Operated by Confederation Corps.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278518"
+  },
+  {
+    "name": "CSS Scylla",
+    "category": "Ships",
+    "summary": "Registry NCC-93165. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278283"
+  },
+  {
+    "name": "CSS Selkie",
+    "category": "Ships",
+    "summary": "Registry NCC-93147. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278197"
+  },
+  {
+    "name": "CSS Zin Kibaru",
+    "category": "Ships",
+    "summary": "Registry NCC-93161. Vessel class Kaplan F17 Patrol Frigate. Affiliated with Confederation of Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278282"
+  },
+  {
+    "name": "Curie",
+    "category": "Ships",
+    "summary": "Registry 03. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000010767"
+  },
+  {
+    "name": "D'Alison",
+    "category": "Ships",
+    "summary": "Registry 10. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013882"
+  },
+  {
+    "name": "Da Vinci",
+    "category": "Ships",
+    "summary": "Registry SB4-0314<tt>⁄</tt>2. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000091933"
+  },
+  {
+    "name": "Death Valley",
+    "category": "Ships",
+    "summary": "Registry NCC-75567. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000258111"
+  },
+  {
+    "name": "Decartes",
+    "category": "Ships",
+    "summary": "Registry 11. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148853"
+  },
+  {
+    "name": "Decius",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008353",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Devoras",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008324",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "DSC 01",
+    "category": "Ships",
+    "summary": "Registry DSC 01. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000227052"
+  },
+  {
+    "name": "DSC 03",
+    "category": "Ships",
+    "summary": "Registry DSC 03. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000262316"
+  },
+  {
+    "name": "DSC 05",
+    "category": "Ships",
+    "summary": "Registry DSC 05. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000244067"
+  },
+  {
+    "name": "DSC 06",
+    "category": "Ships",
+    "summary": "Registry DSC 06. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000244071"
+  },
+  {
+    "name": "DSC 08",
+    "category": "Ships",
+    "summary": "Registry DSC 08. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000245226"
+  },
+  {
+    "name": "DSC 12",
+    "category": "Ships",
+    "summary": "Registry DSC 12. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000248335"
+  },
+  {
+    "name": "DSC 23",
+    "category": "Ships",
+    "summary": "Registry DSC 23. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000246011"
+  },
+  {
+    "name": "DSC 31",
+    "category": "Ships",
+    "summary": "Registry DSC 31. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000262317"
+  },
+  {
+    "name": "DSC-02",
+    "category": "Ships",
+    "summary": "Registry DSC-02. Vessel class UFP-02 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000276949"
+  },
+  {
+    "name": "DSC-04",
+    "category": "Ships",
+    "summary": "Registry DSC-04. Vessel class UFP-02 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000276952"
+  },
+  {
+    "name": "DSC-09",
+    "category": "Ships",
+    "summary": "Registry DSC-09. Vessel class UFP-02 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277790"
+  },
+  {
+    "name": "Dukat's battle cruiser",
+    "category": "Ships",
+    "summary": "Vessel class Jem'Hadar battle cruiser. Affiliated with Dominion.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000098792",
+    "related": [
+      "Dominion"
+    ]
+  },
+  {
+    "name": "ECS Fortunate",
+    "category": "Ships",
+    "summary": "Vessel class Y class. Operated by Earth Cargo Service.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003831"
+  },
+  {
+    "name": "ECS Horizon",
+    "category": "Ships",
+    "summary": "Vessel class J class. Operated by Earth Cargo Service.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003716"
+  },
+  {
+    "name": "Einstein",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>6. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000072524"
+  },
+  {
+    "name": "El-Baz",
+    "category": "Ships",
+    "summary": "Registry 05. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000010766"
+  },
+  {
+    "name": "Endeavour",
+    "category": "Ships",
+    "summary": "Registry OV-105. Vessel class Space shuttle orbiter. Operated by National Aeronautics and Space Administration.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000224287"
+  },
+  {
+    "name": "Enterprise",
+    "category": "Ships",
+    "summary": "Registry NX-01. Vessel class NX class. Operated by Military Assault Command Operations.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001640"
+  },
+  {
+    "name": "Enterprise shuttle 1",
+    "category": "Ships",
+    "summary": "Registry 1. Vessel class Takayama type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174858"
+  },
+  {
+    "name": "Enterprise shuttle 2",
+    "category": "Ships",
+    "summary": "Registry 2. Vessel class Moore type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000124678"
+  },
+  {
+    "name": "Enterprise shuttle 7",
+    "category": "Ships",
+    "summary": "Registry 7. Vessel class Takayama type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174860"
+  },
+  {
+    "name": "Enterprise shuttle 89",
+    "category": "Ships",
+    "summary": "Registry 89. Vessel class Military shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000115439"
+  },
+  {
+    "name": "Enterprise-D shuttlecraft 13",
+    "category": "Ships",
+    "summary": "Registry 13. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013851"
+  },
+  {
+    "name": "Enterprise-D shuttlepod 01",
+    "category": "Ships",
+    "summary": "Registry 01. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000069603"
+  },
+  {
+    "name": "Fairview",
+    "category": "Ships",
+    "summary": "Registry NCC-70492. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259249"
+  },
+  {
+    "name": "Fermi",
+    "category": "Ships",
+    "summary": "Registry 16. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013867"
+  },
+  {
+    "name": "Feynman",
+    "category": "Ships",
+    "summary": "Registry 05. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013876"
+  },
+  {
+    "name": "Friendship 1",
+    "category": "Ships",
+    "summary": "Registry UESPA-1. Operated by United Earth Space Probe Agency.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000004784"
+  },
+  {
+    "name": "Galileo",
+    "category": "Ships",
+    "summary": "Registry 7. Vessel class Stamets type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280513"
+  },
+  {
+    "name": "Galileo II",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>7. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066671"
+  },
+  {
+    "name": "Gemini 8",
+    "category": "Ships",
+    "summary": "Vessel class Gemini capsule. Operated by National Aeronautics and Space Administration.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000171331"
+  },
+  {
+    "name": "Gillespie",
+    "category": "Ships",
+    "summary": "Registry NCC-80102. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000270531"
+  },
+  {
+    "name": "Goddard",
+    "category": "Ships",
+    "summary": "Registry 15. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013768"
+  },
+  {
+    "name": "Groumall",
+    "category": "Ships",
+    "summary": "Vessel class Groumall type. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003261",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Haakona",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008330",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Hawking",
+    "category": "Ships",
+    "summary": "Registry 15. Vessel class Galileo type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066682"
+  },
+  {
+    "name": "Heinlein",
+    "category": "Ships",
+    "summary": "Registry 08. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148865"
+  },
+  {
+    "name": "HMS Bounty",
+    "category": "Ships",
+    "summary": "Vessel class Klingon Bird-of-Prey. Operated by Klingon Imperial Fleet.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000006669",
+    "related": [
+      "Klingon Empire"
+    ]
+  },
+  {
+    "name": "Hypatia",
+    "category": "Ships",
+    "summary": "Registry 03. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000165103"
+  },
+  {
+    "name": "Indiana Jones",
+    "category": "Ships",
+    "summary": "Registry 08. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000030612"
+  },
+  {
+    "name": "Intrepid",
+    "category": "Ships",
+    "summary": "Vessel class Intrepid type. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000676"
+  },
+  {
+    "name": "IRW Khazara",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008352",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "ISS Avenger",
+    "category": "Ships",
+    "summary": "Registry NX-09. Vessel class NX class. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000019998",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "ISS Buran",
+    "category": "Ships",
+    "summary": "Registry NCC-1422. Vessel class Cardenas class. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000231991",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "ISS Cerritos",
+    "category": "Ships",
+    "summary": "Registry NCC-75567. Vessel class California class. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000272541",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "ISS Charon",
+    "category": "Ships",
+    "summary": "Vessel class Charon type. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000232763",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "ISS Defiant",
+    "category": "Ships",
+    "summary": "Registry NX-74205. Vessel class Defiant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000009037",
+    "related": [
+      "Defiant class"
+    ]
+  },
+  {
+    "name": "ISS Discovery",
+    "category": "Ships",
+    "summary": "Registry NCC-1031. Vessel class Crossfield class. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000231986",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "ISS Enterprise",
+    "category": "Ships",
+    "summary": "Registry NCC-1701. Vessel class Constitution class. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000004259",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "ISS Shenzhou",
+    "category": "Ships",
+    "summary": "Registry NCC-1227. Vessel class Walker class. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000231993",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "JF Kennedy",
+    "category": "Ships",
+    "summary": "Registry 15. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148856"
+  },
+  {
+    "name": "Joshua Tree",
+    "category": "Ships",
+    "summary": "Registry NCC-75567. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000258110"
+  },
+  {
+    "name": "Justman",
+    "category": "Ships",
+    "summary": "Registry 03. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000012909"
+  },
+  {
+    "name": "Kelvin shuttle 2",
+    "category": "Ships",
+    "summary": "Registry 2. Vessel class Kelvin type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148777"
+  },
+  {
+    "name": "Kelvin shuttle 3",
+    "category": "Ships",
+    "summary": "Registry 3. Vessel class Kelvin type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000124679"
+  },
+  {
+    "name": "Kelvin shuttle 43",
+    "category": "Ships",
+    "summary": "Registry 43. Vessel class Kelvin type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148259"
+  },
+  {
+    "name": "Kings Canyon",
+    "category": "Ships",
+    "summary": "Registry NCC-75567. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000258506"
+  },
+  {
+    "name": "Kitsilano",
+    "category": "Ships",
+    "summary": "Registry NCC-70492. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259250"
+  },
+  {
+    "name": "Koranak",
+    "category": "Ships",
+    "summary": "Vessel class Keldon class. Operated by Obsidian Order.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008241",
+    "related": [
+      "Obsidian Order",
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Kotoi",
+    "category": "Ships",
+    "summary": "Registry 07. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013881"
+  },
+  {
+    "name": "Kraxon",
+    "category": "Ships",
+    "summary": "Vessel class Galor class. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002999",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Kumari",
+    "category": "Ships",
+    "summary": "Vessel class Andorian battle cruiser. Operated by Andorian Imperial Guard.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001889",
+    "related": [
+      "Andorian Imperial Guard"
+    ]
+  },
+  {
+    "name": "Ley",
+    "category": "Ships",
+    "summary": "Registry 09. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013885"
+  },
+  {
+    "name": "Lindberg",
+    "category": "Ships",
+    "summary": "Registry 09. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148866"
+  },
+  {
+    "name": "Magellan",
+    "category": "Ships",
+    "summary": "Registry 15. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013865"
+  },
+  {
+    "name": "Makar",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Tal Shiar.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008240",
+    "related": [
+      "Tal Shiar",
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Marpole",
+    "category": "Ships",
+    "summary": "Registry NCC-70492. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259251"
+  },
+  {
+    "name": "McAuliffe",
+    "category": "Ships",
+    "summary": "Registry 21. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148859"
+  },
+  {
+    "name": "Medical shuttle 37",
+    "category": "Ships",
+    "summary": "Registry 37. Vessel class Kelvin type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000115434"
+  },
+  {
+    "name": "Monk",
+    "category": "Ships",
+    "summary": "Registry NCC-80102. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000270530"
+  },
+  {
+    "name": "NC-05",
+    "category": "Ships",
+    "summary": "Registry NC-05. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000035922"
+  },
+  {
+    "name": "NCC-1701/12",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>12. Vessel class NCC-1701/3 type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000137661"
+  },
+  {
+    "name": "NCC-1701/3",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>3. Vessel class NCC-1701/3 type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000219448"
+  },
+  {
+    "name": "NCC-1701/4",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>4. Vessel class NCC-1701/3 type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000073299"
+  },
+  {
+    "name": "NCC-1701/9",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>⁄</tt>9. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000073300"
+  },
+  {
+    "name": "NCC-1701\\5A",
+    "category": "Ships",
+    "summary": "Registry NCC-1701<tt>\\</tt><sup>5</sup><sub>A</sub>. Vessel class Aqua-shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000070309"
+  },
+  {
+    "name": "NCC-K7",
+    "category": "Ships",
+    "summary": "Registry NCC-K7. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000030670"
+  },
+  {
+    "name": "NSS T'Pau",
+    "category": "Ships",
+    "summary": "Vessel class T'Pau type. Affiliated with Ni'Var Government.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000274947"
+  },
+  {
+    "name": "Onizuka",
+    "category": "Ships",
+    "summary": "Registry 05 / 07. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013887"
+  },
+  {
+    "name": "Orbital 6",
+    "category": "Ships",
+    "summary": "Registry 06. Vessel class Inspection pod. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000063095"
+  },
+  {
+    "name": "Orbital shuttle 5",
+    "category": "Ships",
+    "summary": "Registry 5. Vessel class Orbital shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000154005"
+  },
+  {
+    "name": "Orbital shuttle 6",
+    "category": "Ships",
+    "summary": "Registry 6. Vessel class Orbital shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000154001"
+  },
+  {
+    "name": "Orbital shuttle 7",
+    "category": "Ships",
+    "summary": "Registry 7. Vessel class Orbital shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000154002"
+  },
+  {
+    "name": "Osler",
+    "category": "Ships",
+    "summary": "Registry NX-75300. Vessel class Osler type. Operated by Division 14.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259847"
+  },
+  {
+    "name": "OV-165",
+    "category": "Ships",
+    "summary": "Registry OV-165. Vessel class Space shuttle orbiter. Operated by National Aeronautics and Space Administration.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000019272"
+  },
+  {
+    "name": "Pi",
+    "category": "Ships",
+    "summary": "Vessel class Romulan scout ship. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008321",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Picasso",
+    "category": "Ships",
+    "summary": "Registry SB11-1201<tt>⁄</tt>1. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000030672"
+  },
+  {
+    "name": "Pike",
+    "category": "Ships",
+    "summary": "Registry 12. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000045545"
+  },
+  {
+    "name": "Prakesh",
+    "category": "Ships",
+    "summary": "Vessel class Galor class. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000056969",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "PT Farnsworth",
+    "category": "Ships",
+    "summary": "Registry 10. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148867"
+  },
+  {
+    "name": "Raging Queen",
+    "category": "Ships",
+    "summary": "Registry NCC-42284. Vessel class Curry type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002803"
+  },
+  {
+    "name": "Ravinok",
+    "category": "Ships",
+    "summary": "Vessel class Ravinok type. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000041572",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Red Wood",
+    "category": "Ships",
+    "summary": "Registry NCC-77567. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284271"
+  },
+  {
+    "name": "Reklar",
+    "category": "Ships",
+    "summary": "Vessel class Galor class. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003002",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Saavik",
+    "category": "Ships",
+    "summary": "Registry 3. Vessel class Type 14 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287424"
+  },
+  {
+    "name": "Sacajawea",
+    "category": "Ships",
+    "summary": "Registry 05. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000014818"
+  },
+  {
+    "name": "Sakharov",
+    "category": "Ships",
+    "summary": "Registry 01. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000213434"
+  },
+  {
+    "name": "Sam Freedle",
+    "category": "Ships",
+    "summary": "Registry 12. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148868"
+  },
+  {
+    "name": "Sarajevo",
+    "category": "Ships",
+    "summary": "Registry NC-27. Vessel class Sarajevo type. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013829"
+  },
+  {
+    "name": "SD-103",
+    "category": "Ships",
+    "summary": "Registry NAR-25820. Vessel class SD-103 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002767"
+  },
+  {
+    "name": "Setar",
+    "category": "Ships",
+    "summary": "Registry NCC-1631<tt>⁄</tt>4. Vessel class Class F shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000215200"
+  },
+  {
+    "name": "SHN 03",
+    "category": "Ships",
+    "summary": "Registry 03. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000243954"
+  },
+  {
+    "name": "SHNZ 03",
+    "category": "Ships",
+    "summary": "Registry SHNZ 03. Vessel class Class C shuttlecraft. Affiliated with Terran Empire.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000241244",
+    "related": [
+      "Terran Empire"
+    ]
+  },
+  {
+    "name": "Shuttle 06",
+    "category": "Ships",
+    "summary": "Registry 06. Vessel class Protostar type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000273754"
+  },
+  {
+    "name": "Shuttle 07",
+    "category": "Ships",
+    "summary": "Registry 07. Vessel class Protostar type aquashuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284507"
+  },
+  {
+    "name": "Shuttle 12091",
+    "category": "Ships",
+    "summary": "Registry 12091. Vessel class Military shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000115442"
+  },
+  {
+    "name": "Shuttle 78072",
+    "category": "Ships",
+    "summary": "Registry 78072. Vessel class Military shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000115447"
+  },
+  {
+    "name": "Shuttlepod 1",
+    "category": "Ships",
+    "summary": "Registry 1. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000031603"
+  },
+  {
+    "name": "Shuttlepod 2",
+    "category": "Ships",
+    "summary": "Registry 2. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000033591"
+  },
+  {
+    "name": "SMT 05",
+    "category": "Ships",
+    "summary": "Registry SMT 05. Vessel class Class C shuttlecraft. Operated by Section 31.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000243604",
+    "related": [
+      "Section 31"
+    ]
+  },
+  {
+    "name": "SPT 21",
+    "category": "Ships",
+    "summary": "Registry SPT 21. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226814"
+  },
+  {
+    "name": "SS Beagle",
+    "category": "Ships",
+    "summary": "Vessel class Class 4 stardrive vessel. Operated by Merchant Marine.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001095"
+  },
+  {
+    "name": "SS Birdseye",
+    "category": "Ships",
+    "summary": "Registry 4077. Vessel class Birdseye type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000034088"
+  },
+  {
+    "name": "SS Eleos XII",
+    "category": "Ships",
+    "summary": "Registry NAR-59019. Vessel class Phoenix class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287268"
+  },
+  {
+    "name": "SS La Sirena",
+    "category": "Ships",
+    "summary": "Registry NAR-93131. Vessel class Kaplan F17 Speed Freighter.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000251918"
+  },
+  {
+    "name": "SS Lakul",
+    "category": "Ships",
+    "summary": "Registry NFT-7793. Vessel class Whorfin class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000012752"
+  },
+  {
+    "name": "SS Mariposa",
+    "category": "Ships",
+    "summary": "Registry NAR-7678. Vessel class DY-500 class. Operated by United Nations.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000005229"
+  },
+  {
+    "name": "SS Robert Fox",
+    "category": "Ships",
+    "summary": "Registry NFT-1327. Vessel class Whorfin class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000011802"
+  },
+  {
+    "name": "SS Santa Maria",
+    "category": "Ships",
+    "summary": "Registry BDR-529. Vessel class Erewon class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000235415"
+  },
+  {
+    "name": "SS Tsiolkovsky",
+    "category": "Ships",
+    "summary": "Registry NCC-53911. Vessel class Oberth class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003536"
+  },
+  {
+    "name": "SS Vico",
+    "category": "Ships",
+    "summary": "Registry NAR-18834. Vessel class Oberth class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000011801"
+  },
+  {
+    "name": "SS Xhosa",
+    "category": "Ships",
+    "summary": "Vessel class Antares class. Operated by Kasidy Yates Interstellar Freights.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000017490"
+  },
+  {
+    "name": "Surak",
+    "category": "Ships",
+    "summary": "Registry VS-5047-61192259584-5. Vessel class Long range shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003715"
+  },
+  {
+    "name": "T'Met",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Tal Shiar.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000008326",
+    "related": [
+      "Tal Shiar",
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "T'Pau",
+    "category": "Ships",
+    "summary": "Registry NSP-17938. Vessel class Apollo class. Operated by Vulcan National Merchant Fleet.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000082271"
+  },
+  {
+    "name": "Takayama",
+    "category": "Ships",
+    "summary": "Registry 5. Vessel class Takayama type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174859"
+  },
+  {
+    "name": "Telev's battle cruiser",
+    "category": "Ships",
+    "summary": "Vessel class Andorian battle cruiser. Operated by Andorian Imperial Guard.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000187144",
+    "related": [
+      "Andorian Imperial Guard"
+    ]
+  },
+  {
+    "name": "Tereshkova",
+    "category": "Ships",
+    "summary": "Registry 20. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000148858"
+  },
+  {
+    "name": "Terix",
+    "category": "Ships",
+    "summary": "Vessel class D'deridex class. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000098082",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Trager",
+    "category": "Ships",
+    "summary": "Vessel class Galor class. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003003",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "UFP-02",
+    "category": "Ships",
+    "summary": "Registry UFP-02. Vessel class UFP-02 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000274807"
+  },
+  {
+    "name": "UFP-11",
+    "category": "Ships",
+    "summary": "Registry UFP-11. Vessel class UFP-02 type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000274831"
+  },
+  {
+    "name": "USS Ahwahnee",
+    "category": "Ships",
+    "summary": "Registry NCC-2048. Vessel class Constitution II class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066385"
+  },
+  {
+    "name": "USS Ajax",
+    "category": "Ships",
+    "summary": "Registry NCC-11574. Vessel class Apollo class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000212"
+  },
+  {
+    "name": "USS Akira",
+    "category": "Ships",
+    "summary": "Registry NCC-62497. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280741"
+  },
+  {
+    "name": "USS Aledo",
+    "category": "Ships",
+    "summary": "Registry NA-01. Vessel class Texas class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284130",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Alhambra",
+    "category": "Ships",
+    "summary": "Registry NCC-75256. Vessel class California class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000260174"
+  },
+  {
+    "name": "USS Almagest",
+    "category": "Ships",
+    "summary": "Registry NCC-91870. Vessel class Sutherland class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277841"
+  },
+  {
+    "name": "USS Amalthea",
+    "category": "Ships",
+    "summary": "Registry NCC-80108. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289231",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Anaheim",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284347",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Appalachia",
+    "category": "Ships",
+    "summary": "Registry NCC-52136. Vessel class Steamrunner class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002827",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Archer",
+    "category": "Ships",
+    "summary": "Registry NCC-627. Vessel class Archer type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280122"
+  },
+  {
+    "name": "USS Archimedes",
+    "category": "Ships",
+    "summary": "Registry NCC-83002. Vessel class Obena class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000272844",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Argo",
+    "category": "Ships",
+    "summary": "Registry NCC-61357. Vessel class Saber class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288779"
+  },
+  {
+    "name": "USS Ariel",
+    "category": "Ships",
+    "summary": "Registry NCC-80114. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289375",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Aries",
+    "category": "Ships",
+    "summary": "Registry NCC-45167. Vessel class Renaissance class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000287"
+  },
+  {
+    "name": "USS Arsinoe",
+    "category": "Ships",
+    "summary": "Registry NCC-75307. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277864"
+  },
+  {
+    "name": "USS Ashland",
+    "category": "Ships",
+    "summary": "Registry NCC-82835. Vessel class Sagan class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289501"
+  },
+  {
+    "name": "USS Avalon",
+    "category": "Ships",
+    "summary": "Registry NCC-63887. Vessel class Akira class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277503",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Azetbur",
+    "category": "Ships",
+    "summary": "Registry NCC-90232. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287441"
+  },
+  {
+    "name": "USS Bellerophon",
+    "category": "Ships",
+    "summary": "Registry NCC-62048. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000062851"
+  },
+  {
+    "name": "USS Berlin",
+    "category": "Ships",
+    "summary": "Registry NCC-14232. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002829"
+  },
+  {
+    "name": "USS Biddeford",
+    "category": "Ships",
+    "summary": "Registry NCC-0718. Vessel class Newton type. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174857",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Bonchune",
+    "category": "Ships",
+    "summary": "Registry NCC-70915. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001810"
+  },
+  {
+    "name": "USS Bonestell",
+    "category": "Ships",
+    "summary": "Registry NCC-31600. Vessel class Oberth class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000243570"
+  },
+  {
+    "name": "USS Bradbury",
+    "category": "Ships",
+    "summary": "Registry NX-72307. Vessel class Bradbury class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001629"
+  },
+  {
+    "name": "USS Brattain",
+    "category": "Ships",
+    "summary": "Registry NCC-21166. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001777"
+  },
+  {
+    "name": "USS Budapest",
+    "category": "Ships",
+    "summary": "Registry NCC-64923. Vessel class Norway class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002834"
+  },
+  {
+    "name": "USS Buran",
+    "category": "Ships",
+    "summary": "Registry NCC-1422. Vessel class Cardenas class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000228523"
+  },
+  {
+    "name": "USS Burbank",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284349",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Cabot",
+    "category": "Ships",
+    "summary": "Registry NCC-1427. Vessel class Magee class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000248966"
+  },
+  {
+    "name": "USS Callisto",
+    "category": "Ships",
+    "summary": "Registry NCC-80109. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289223",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Carlsbad",
+    "category": "Ships",
+    "summary": "Registry NCC-73110. Vessel class California class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000282912"
+  },
+  {
+    "name": "USS Centaur",
+    "category": "Ships",
+    "summary": "Registry NCC-42043. Vessel class Centaur type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000639"
+  },
+  {
+    "name": "USS Chandrasekhar",
+    "category": "Ships",
+    "summary": "Registry NCC-91816. Vessel class Sutherland class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287443"
+  },
+  {
+    "name": "USS Charleston",
+    "category": "Ships",
+    "summary": "Registry NCC-42285. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002837"
+  },
+  {
+    "name": "USS Charon",
+    "category": "Ships",
+    "summary": "Registry NCC-80111. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289636",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Chawla",
+    "category": "Ships",
+    "summary": "Registry NCC-82807. Vessel class Sagan class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289730"
+  },
+  {
+    "name": "USS Chekov",
+    "category": "Ships",
+    "summary": "Registry NCC-57302. Vessel class Springfield class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000350"
+  },
+  {
+    "name": "USS Christopher",
+    "category": "Ships",
+    "summary": "Registry NCC-97936. Vessel class Gagarin class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000231283"
+  },
+  {
+    "name": "USS Clark",
+    "category": "Ships",
+    "summary": "Registry NCC-90206. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277899"
+  },
+  {
+    "name": "USS Cobb",
+    "category": "Ships",
+    "summary": "Registry NCC-90219. Vessel class Reliant class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289348",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Cole",
+    "category": "Ships",
+    "summary": "Registry NCC-97938. Vessel class Echelon class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288635"
+  },
+  {
+    "name": "USS Constance",
+    "category": "Ships",
+    "summary": "Registry NCC-10367. Vessel class Constellation class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287169"
+  },
+  {
+    "name": "USS Constellation",
+    "category": "Ships",
+    "summary": "Registry NCC-1017. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000072773"
+  },
+  {
+    "name": "USS Corpus Christi",
+    "category": "Ships",
+    "summary": "Registry NA-03. Vessel class Texas class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284350",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Credence",
+    "category": "Ships",
+    "summary": "Registry NCC-2604. Vessel class Credence type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000274605"
+  },
+  {
+    "name": "USS Culver City",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284351",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Cunningham",
+    "category": "Ships",
+    "summary": "Registry NCC-97949. Vessel class Gagarin class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287447"
+  },
+  {
+    "name": "USS Curry",
+    "category": "Ships",
+    "summary": "Registry NCC-42254. Vessel class Curry type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002933"
+  },
+  {
+    "name": "USS Dallas",
+    "category": "Ships",
+    "summary": "Registry NA-02. Vessel class Texas class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284353",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Defiant",
+    "category": "Ships",
+    "summary": "Registry NX-74205. Vessel class Defiant class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000178",
+    "related": [
+      "Defiant class",
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Dresselhaus",
+    "category": "Ships",
+    "summary": "Registry NCC-325019. Vessel class Dresselhaus type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000262664"
+  },
+  {
+    "name": "USS Drexler",
+    "category": "Ships",
+    "summary": "Registry NCC-97626. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289224",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Eagle",
+    "category": "Ships",
+    "summary": "Registry NCC-956. Vessel class Constitution II class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000291"
+  },
+  {
+    "name": "USS Eaves",
+    "category": "Ships",
+    "summary": "Registry NCC-97621. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289351",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Edison",
+    "category": "Ships",
+    "summary": "Registry NCC-1683. Vessel class Hoover class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226283"
+  },
+  {
+    "name": "USS Elkins",
+    "category": "Ships",
+    "summary": "Registry NCC-74121. Vessel class Elkins type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002840"
+  },
+  {
+    "name": "USS Emden",
+    "category": "Ships",
+    "summary": "Registry NCC-1856. Vessel class Constitution II class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001811"
+  },
+  {
+    "name": "USS Enkidu",
+    "category": "Ships",
+    "summary": "Registry NCC-90205. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280746"
+  },
+  {
+    "name": "USS Equinox",
+    "category": "Ships",
+    "summary": "Registry NCC-72381. Vessel class Nova class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001175"
+  },
+  {
+    "name": "USS Erebus",
+    "category": "Ships",
+    "summary": "Registry NCC-72435. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289352",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Essex",
+    "category": "Ships",
+    "summary": "Registry NCC-173. Vessel class Daedalus class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002903"
+  },
+  {
+    "name": "USS Eureka",
+    "category": "Ships",
+    "summary": "Registry NCC-74543. Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284356",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Europa",
+    "category": "Ships",
+    "summary": "Registry NCC-1648. Vessel class Nimitz class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226269"
+  },
+  {
+    "name": "USS Excalibur",
+    "category": "Ships",
+    "summary": "Registry NCC-1664. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000092638"
+  },
+  {
+    "name": "USS Exeter",
+    "category": "Ships",
+    "summary": "Registry NCC-1672. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066211"
+  },
+  {
+    "name": "USS Explorer",
+    "category": "Ships",
+    "summary": "Registry NCC-82821. Vessel class Sagan class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289731"
+  },
+  {
+    "name": "USS Farragut",
+    "category": "Ships",
+    "summary": "Registry NCC-1647. Vessel class Farragut type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000126417"
+  },
+  {
+    "name": "USS Fearless",
+    "category": "Ships",
+    "summary": "Registry NCC-14598. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002850"
+  },
+  {
+    "name": "USS Federation",
+    "category": "Ships",
+    "summary": "Registry NCC-325002. Vessel class Pax class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000282957"
+  },
+  {
+    "name": "USS Firebrand",
+    "category": "Ships",
+    "summary": "Registry NCC-68723. Vessel class Freedom class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000351"
+  },
+  {
+    "name": "USS Firesword",
+    "category": "Ships",
+    "summary": "Registry NCC-64280. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280742"
+  },
+  {
+    "name": "USS Forrest",
+    "category": "Ships",
+    "summary": "Registry NCC-75077. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289229",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Franklin",
+    "category": "Ships",
+    "summary": "Registry NX-326. Vessel class Freedom class. Affiliated with United Earth.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000210657"
+  },
+  {
+    "name": "USS Fredrickson",
+    "category": "Ships",
+    "summary": "Registry NCC-42111. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001814"
+  },
+  {
+    "name": "USS Fresno",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284357",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Gagarin",
+    "category": "Ships",
+    "summary": "Registry NCC-1309. Vessel class Shepard class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000230078"
+  },
+  {
+    "name": "USS Galatea",
+    "category": "Ships",
+    "summary": "Registry NCC-80112. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289235",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Galaxy",
+    "category": "Ships",
+    "summary": "Registry NCC-70637. Vessel class Galaxy class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000177860"
+  },
+  {
+    "name": "USS Ganges",
+    "category": "Ships",
+    "summary": "Registry NCC-72454. Vessel class Danube class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001309"
+  },
+  {
+    "name": "USS Gilgamesh",
+    "category": "Ships",
+    "summary": "Registry NCC-74669. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277856"
+  },
+  {
+    "name": "USS Glasgow",
+    "category": "Ships",
+    "summary": "Registry NCC-75117. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289724"
+  },
+  {
+    "name": "USS Glenn",
+    "category": "Ships",
+    "summary": "Registry NCC-1030. Vessel class Crossfield class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226797"
+  },
+  {
+    "name": "USS Gotana-Retz",
+    "category": "Ships",
+    "summary": "Registry NCC-97951. Vessel class Gagarin class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289735"
+  },
+  {
+    "name": "USS Hanson",
+    "category": "Ships",
+    "summary": "Registry NCC-76725. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289667",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Harlan",
+    "category": "Ships",
+    "summary": "Registry NCC-52277. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289230",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Hathaway",
+    "category": "Ships",
+    "summary": "Registry NCC-2593. Vessel class Constellation class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002912"
+  },
+  {
+    "name": "USS Helios",
+    "category": "Ships",
+    "summary": "Registry NCC-63284. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277903"
+  },
+  {
+    "name": "USS Hiawatha",
+    "category": "Ships",
+    "summary": "Registry NCC-815. Vessel class Hiawatha type. Operated by Starfleet Medical.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000242474"
+  },
+  {
+    "name": "USS Hikaru Sulu",
+    "category": "Ships",
+    "summary": "Registry NCC-92420. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277512",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Himalia",
+    "category": "Ships",
+    "summary": "Registry NCC-80116. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289218",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Honshu",
+    "category": "Ships",
+    "summary": "Registry NCC-60205. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000642"
+  },
+  {
+    "name": "USS Hood",
+    "category": "Ships",
+    "summary": "Registry NCC-42296. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066216"
+  },
+  {
+    "name": "USS Horizon",
+    "category": "Ships",
+    "summary": "Registry NCC-176. Vessel class Daedalus class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000212898"
+  },
+  {
+    "name": "USS Hrothgar",
+    "category": "Ships",
+    "summary": "Registry NCC-74975. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277869"
+  },
+  {
+    "name": "USS Huron",
+    "category": "Ships",
+    "summary": "Registry NCC-F1913. Vessel class Huron type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003615"
+  },
+  {
+    "name": "USS Hutchinson",
+    "category": "Ships",
+    "summary": "Registry NCC-74957. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277866"
+  },
+  {
+    "name": "USS Huygens",
+    "category": "Ships",
+    "summary": "Registry NCC-91814. Vessel class Sutherland class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277888"
+  },
+  {
+    "name": "USS Iapetus",
+    "category": "Ships",
+    "summary": "Registry NCC-80115. Vessel class Luna class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289665",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Ibn al-Haytham",
+    "category": "Ships",
+    "summary": "Registry NCC-91965. Vessel class Sutherland class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277890"
+  },
+  {
+    "name": "USS Ibn Majid",
+    "category": "Ships",
+    "summary": "Registry NCC-75710. Vessel class Curiosity class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000278008"
+  },
+  {
+    "name": "USS Igraine",
+    "category": "Ships",
+    "summary": "Registry NCC-74980. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289668",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Inaieu",
+    "category": "Ships",
+    "summary": "Registry NCC-75018. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289723"
+  },
+  {
+    "name": "USS Io",
+    "category": "Ships",
+    "summary": "Registry NCC-80105. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289634",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Jaresh-Inyo",
+    "category": "Ships",
+    "summary": "Registry NCC-75020. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289726"
+  },
+  {
+    "name": "USS Jenolan",
+    "category": "Ships",
+    "summary": "Registry NCC-2010. Vessel class Sydney class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001689"
+  },
+  {
+    "name": "USS John Kelly",
+    "category": "Ships",
+    "summary": "Registry NCC-97944. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289228",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Kelvin",
+    "category": "Ships",
+    "summary": "Registry NCC-0514. Vessel class Kelvin type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000115214"
+  },
+  {
+    "name": "USS Kerala",
+    "category": "Ships",
+    "summary": "Registry NCC-1255. Vessel class Shepard class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226304"
+  },
+  {
+    "name": "USS Korolev",
+    "category": "Ships",
+    "summary": "Registry NCC-2014. Vessel class Constitution II class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001791"
+  },
+  {
+    "name": "USS Kyushu",
+    "category": "Ships",
+    "summary": "Registry NCC-65491. Vessel class New Orleans class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000352"
+  },
+  {
+    "name": "USS Lakota",
+    "category": "Ships",
+    "summary": "Registry NCC-42768. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003500"
+  },
+  {
+    "name": "USS Lantree",
+    "category": "Ships",
+    "summary": "Registry NCC-1837. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003646"
+  },
+  {
+    "name": "USS Leeds",
+    "category": "Ships",
+    "summary": "Registry NCC-70352. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000641"
+  },
+  {
+    "name": "USS Leondegrance",
+    "category": "Ships",
+    "summary": "Registry NCC-2176. Vessel class Lancelot class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000251260"
+  },
+  {
+    "name": "USS Lexington",
+    "category": "Ships",
+    "summary": "Registry NCC-1709. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000092641"
+  },
+  {
+    "name": "USS Luna",
+    "category": "Ships",
+    "summary": "Registry NCC-80101. Vessel class Luna class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280745"
+  },
+  {
+    "name": "USS MacDuff",
+    "category": "Ships",
+    "summary": "Registry NCC-1877. Vessel class Miranda class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000270340",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Majestic",
+    "category": "Ships",
+    "summary": "Registry NCC-31060. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000536"
+  },
+  {
+    "name": "USS Malinche",
+    "category": "Ships",
+    "summary": "Vessel class Excelsior class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000672",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Mandel",
+    "category": "Ships",
+    "summary": "Registry NCC-72210. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289227",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Masaka",
+    "category": "Ships",
+    "summary": "Registry NCC-63277. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289669",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Mayflower",
+    "category": "Ships",
+    "summary": "Registry NCC-1621. Vessel class Mayflower type. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000116744",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Melbourne",
+    "category": "Ships",
+    "summary": "Registry NCC-62043. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066381"
+  },
+  {
+    "name": "USS Merced",
+    "category": "Ships",
+    "summary": "Registry NCC-87075. Vessel class California class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001792"
+  },
+  {
+    "name": "USS Merrimac",
+    "category": "Ships",
+    "summary": "Registry NCC-61827. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066380"
+  },
+  {
+    "name": "USS Mestral",
+    "category": "Ships",
+    "summary": "Registry NCC-42027. Vessel class Excelsior II class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288649"
+  },
+  {
+    "name": "USS Minor",
+    "category": "Ships",
+    "summary": "Registry NCC-97452. Vessel class Echelon class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289733"
+  },
+  {
+    "name": "USS Mitchell",
+    "category": "Ships",
+    "summary": "Registry NCC-325027. Vessel class Merian class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000276881"
+  },
+  {
+    "name": "USS Monitor",
+    "category": "Ships",
+    "summary": "Registry NCC-61826. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003653"
+  },
+  {
+    "name": "USS Mount Shasta",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284358",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Musashi",
+    "category": "Ships",
+    "summary": "Registry NCC-74660. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002918"
+  },
+  {
+    "name": "USS Nash",
+    "category": "Ships",
+    "summary": "Registry NCC-2010-5. Vessel class Sydney class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003657"
+  },
+  {
+    "name": "USS Nathan Hale",
+    "category": "Ships",
+    "summary": "Registry NCC-86501. Vessel class Inquiry class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277851"
+  },
+  {
+    "name": "USS Nautilus",
+    "category": "Ships",
+    "summary": "Registry NCC-31910. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002919"
+  },
+  {
+    "name": "USS New Jersey",
+    "category": "Ships",
+    "summary": "Registry NCC-1975. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000247300"
+  },
+  {
+    "name": "USS Newton",
+    "category": "Ships",
+    "summary": "Registry NCC-1727. Vessel class Newton type. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000125556",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Noble",
+    "category": "Ships",
+    "summary": "Registry NCC-325002. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000264640"
+  },
+  {
+    "name": "USS Nog",
+    "category": "Ships",
+    "summary": "Registry NCC-325070. Vessel class Eisenberg class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000262574"
+  },
+  {
+    "name": "USS Norgay",
+    "category": "Ships",
+    "summary": "Registry NCC-86538. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289353",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Oakland",
+    "category": "Ships",
+    "summary": "Registry NCC-75012. Vessel class California class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259845"
+  },
+  {
+    "name": "USS Oberon",
+    "category": "Ships",
+    "summary": "Registry NCC-80103. Vessel class Luna class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277885"
+  },
+  {
+    "name": "USS Oberth",
+    "category": "Ships",
+    "summary": "Registry NCC-602. Vessel class Oberth class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001797"
+  },
+  {
+    "name": "USS Odyssey",
+    "category": "Ships",
+    "summary": "Registry NCC-71832. Vessel class Galaxy class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002072"
+  },
+  {
+    "name": "USS Okuda",
+    "category": "Ships",
+    "summary": "Registry NCC-74107. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277871"
+  },
+  {
+    "name": "USS Pachacuti",
+    "category": "Ships",
+    "summary": "Registry NCC-74181. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277873"
+  },
+  {
+    "name": "USS Pacific Palisades",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284359",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Pasteur",
+    "category": "Ships",
+    "summary": "Registry NCC-58925. Vessel class Olympic class. Operated by Starfleet Medical.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003524"
+  },
+  {
+    "name": "USS Peregrine",
+    "category": "Ships",
+    "summary": "Registry NCC-1549. Vessel class Sombra class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000281714"
+  },
+  {
+    "name": "USS Pioneer",
+    "category": "Ships",
+    "summary": "Registry NCC-1500. Vessel class Pioneer class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287181"
+  },
+  {
+    "name": "USS Potemkin",
+    "category": "Ships",
+    "summary": "Registry NCC-1657. Vessel class Constitution class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000295"
+  },
+  {
+    "name": "USS Princeton",
+    "category": "Ships",
+    "summary": "Registry NCC-59804. Vessel class Niagara class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000355"
+  },
+  {
+    "name": "USS Proteus",
+    "category": "Ships",
+    "summary": "Registry NCC-80117. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289666",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Rabin",
+    "category": "Ships",
+    "summary": "Registry NCC-63293. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000112722"
+  },
+  {
+    "name": "USS Raven",
+    "category": "Ships",
+    "summary": "Registry NAR-32450. Vessel class Raven type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000005192"
+  },
+  {
+    "name": "USS Redding",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284360",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Relativity",
+    "category": "Ships",
+    "summary": "Registry NCV-474439-G. Vessel class Wells class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000241"
+  },
+  {
+    "name": "USS Repulse",
+    "category": "Ships",
+    "summary": "Registry NCC-2544. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003649"
+  },
+  {
+    "name": "USS Resnik",
+    "category": "Ships",
+    "summary": "Registry NCC-97945. Vessel class Gagarin class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287446"
+  },
+  {
+    "name": "USS Rhea",
+    "category": "Ships",
+    "summary": "Registry NCC-80110. Vessel class Luna class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289354",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Rhode Island",
+    "category": "Ships",
+    "summary": "Registry NCC-72701. Vessel class Nova class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002965"
+  },
+  {
+    "name": "USS Rio Grande",
+    "category": "Ships",
+    "summary": "Registry NCC-72452. Vessel class Danube class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000228"
+  },
+  {
+    "name": "USS Riverside",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284361",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Ross",
+    "category": "Ships",
+    "summary": "Registry NCC-76710. Vessel class Ross class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280743"
+  },
+  {
+    "name": "USS Rubicon",
+    "category": "Ships",
+    "summary": "Registry NCC-72936. Vessel class Danube class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000259"
+  },
+  {
+    "name": "USS Rubidoux",
+    "category": "Ships",
+    "summary": "Registry NCC-12109. Vessel class California class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259842"
+  },
+  {
+    "name": "USS Rustazh",
+    "category": "Ships",
+    "summary": "Registry NCC-86503. Vessel class Inquiry class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277845"
+  },
+  {
+    "name": "USS San Diego",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284362",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS San Jose",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284363",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Santa Monica",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284364",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Sarahd",
+    "category": "Ships",
+    "summary": "Registry NCC-90227. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287980"
+  },
+  {
+    "name": "USS Saratoga",
+    "category": "Ships",
+    "summary": "Registry NCC-1887. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066573"
+  },
+  {
+    "name": "USS Sentinel",
+    "category": "Ships",
+    "summary": "Registry NCC-68455. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000229"
+  },
+  {
+    "name": "USS Shackleton",
+    "category": "Ships",
+    "summary": "Registry NCC-86517. Vessel class Inquiry class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277853"
+  },
+  {
+    "name": "USS Shallash",
+    "category": "Ships",
+    "summary": "Registry NCC-90235. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287442"
+  },
+  {
+    "name": "USS Shenandoah",
+    "category": "Ships",
+    "summary": "Registry NCC-73024. Vessel class Danube class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003219"
+  },
+  {
+    "name": "USS Sherman Oaks",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284365",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS ShirKahr",
+    "category": "Ships",
+    "summary": "Registry NCC-31905. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000644"
+  },
+  {
+    "name": "USS Shran",
+    "category": "Ships",
+    "summary": "Registry NCC-1413. Vessel class Magee class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226293"
+  },
+  {
+    "name": "USS Shras",
+    "category": "Ships",
+    "summary": "Registry NCC-90211. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287439"
+  },
+  {
+    "name": "USS Sitak",
+    "category": "Ships",
+    "summary": "Registry NCC-32591. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000537"
+  },
+  {
+    "name": "USS Solvang",
+    "category": "Ships",
+    "summary": "Registry NCC-12101. Vessel class California class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000260687"
+  },
+  {
+    "name": "USS Song",
+    "category": "Ships",
+    "summary": "Registry NCC-325084. Vessel class Courage class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000264417"
+  },
+  {
+    "name": "USS Sovereign",
+    "category": "Ships",
+    "summary": "Registry NCC-73811. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000067751"
+  },
+  {
+    "name": "USS Spector",
+    "category": "Ships",
+    "summary": "Registry NCC-63898. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000054644",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Sternbach",
+    "category": "Ships",
+    "summary": "Registry NCC-97942. Vessel class Echelon class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288632"
+  },
+  {
+    "name": "USS Sutherland",
+    "category": "Ships",
+    "summary": "Registry NCC-72015. Vessel class Nebula class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001266"
+  },
+  {
+    "name": "USS Syracuse",
+    "category": "Ships",
+    "summary": "Registry NCC-17744. Vessel class Galaxy class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002924"
+  },
+  {
+    "name": "USS T'Jan",
+    "category": "Ships",
+    "summary": "Registry NCC-90213. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287981"
+  },
+  {
+    "name": "USS T'Plana-Hath",
+    "category": "Ships",
+    "summary": "Registry NCC-1004. Vessel class Engle class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226276"
+  },
+  {
+    "name": "USS Thomas Paine",
+    "category": "Ships",
+    "summary": "Registry NCC-65530. Vessel class New Orleans class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000807"
+  },
+  {
+    "name": "USS Thunderchild",
+    "category": "Ships",
+    "summary": "Registry NCC-63549. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000052597"
+  },
+  {
+    "name": "USS Thy'lek Shran",
+    "category": "Ships",
+    "summary": "Registry NCC-90225. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287440"
+  },
+  {
+    "name": "USS Tian An Men",
+    "category": "Ships",
+    "summary": "Registry NCC-21382. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002802"
+  },
+  {
+    "name": "USS Tiro",
+    "category": "Ships",
+    "summary": "Registry NCC-90216. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000280747"
+  },
+  {
+    "name": "USS Titan",
+    "category": "Ships",
+    "summary": "Registry NCC-80102. Vessel class Luna class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001830"
+  },
+  {
+    "name": "USS Tourangeau",
+    "category": "Ships",
+    "summary": "Registry NCC-80113. Vessel class Luna class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289225",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Trial",
+    "category": "Ships",
+    "summary": "Registry NCC-1948. Vessel class Miranda class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003660"
+  },
+  {
+    "name": "USS Trieste",
+    "category": "Ships",
+    "summary": "Registry NCC-37124. Vessel class Merced class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003510"
+  },
+  {
+    "name": "USS Triton",
+    "category": "Ships",
+    "summary": "Registry NCC-80106. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289637",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Trumbull",
+    "category": "Ships",
+    "summary": "Registry NCC-72370. Vessel class Duderstadt class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288627"
+  },
+  {
+    "name": "USS Uhura",
+    "category": "Ships",
+    "summary": "Registry NCC-90214. Vessel class Reliant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277897"
+  },
+  {
+    "name": "USS Vacaville",
+    "category": "Ships",
+    "summary": "Registry NCC-72707. Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284366",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Valiant",
+    "category": "Ships",
+    "summary": "Registry NCC-74210. Vessel class Defiant class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000066348",
+    "related": [
+      "Defiant class"
+    ]
+  },
+  {
+    "name": "USS Valkyrie",
+    "category": "Ships",
+    "summary": "Registry NCC-74877. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277859"
+  },
+  {
+    "name": "USS Vallejo",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284367",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Valley Forge",
+    "category": "Ships",
+    "summary": "Registry NCC-43305. Vessel class Excelsior class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000646"
+  },
+  {
+    "name": "USS Van Citters",
+    "category": "Ships",
+    "summary": "Registry NCC-72504. Vessel class Sovereign class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284346",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Vancouver",
+    "category": "Ships",
+    "summary": "Registry NCC-70492. Vessel class Parliament class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000259256"
+  },
+  {
+    "name": "USS Vanguard",
+    "category": "Ships",
+    "summary": "Registry NCC-75148. Vessel class Ross class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277893"
+  },
+  {
+    "name": "USS Varian Fry",
+    "category": "Ships",
+    "summary": "Registry NCC-87883. Vessel class Inquiry class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000287437"
+  },
+  {
+    "name": "USS Vengeance",
+    "category": "Ships",
+    "summary": "Vessel class Dreadnought class. Operated by Section 31.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174630",
+    "related": [
+      "Section 31"
+    ]
+  },
+  {
+    "name": "USS Venture",
+    "category": "Ships",
+    "summary": "Registry NCC-71854. Vessel class Galaxy class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002801"
+  },
+  {
+    "name": "USS Victory",
+    "category": "Ships",
+    "summary": "Registry NCC-9754. Vessel class Constellation class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000002959"
+  },
+  {
+    "name": "USS Warspite",
+    "category": "Ships",
+    "summary": "Registry NCC-74922. Vessel class Sovereign class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000289727"
+  },
+  {
+    "name": "USS Wayfarer",
+    "category": "Ships",
+    "summary": "Registry NCC-80035. Vessel class Sovereign class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000283982",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Wersching",
+    "category": "Ships",
+    "summary": "Registry NCC-63328. Vessel class Akira class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288778"
+  },
+  {
+    "name": "USS West Covina",
+    "category": "Ships",
+    "summary": "Vessel class California class. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000284368",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "USS Yamaguchi",
+    "category": "Ships",
+    "summary": "Registry NCC-26510. Vessel class Ambassador class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000000358"
+  },
+  {
+    "name": "USS Yamato",
+    "category": "Ships",
+    "summary": "Registry NCC-24383<sup>↓</sup>. Vessel class Galaxy class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000047573"
+  },
+  {
+    "name": "USS Yeager",
+    "category": "Ships",
+    "summary": "Registry NCC-1437. Vessel class Cardenas class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000226307"
+  },
+  {
+    "name": "USS Yi Sun-Sin",
+    "category": "Ships",
+    "summary": "Registry NCC-76545. Vessel class Ross class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000277895"
+  },
+  {
+    "name": "USS Yorktown",
+    "category": "Ships",
+    "summary": "Registry NCC-97422. Vessel class Echelon class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000288662"
+  },
+  {
+    "name": "USS Yosemite",
+    "category": "Ships",
+    "summary": "Registry NCC-19002. Vessel class Oberth class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003532"
+  },
+  {
+    "name": "USS Zheng He",
+    "category": "Ships",
+    "summary": "Registry NCC-86505. Vessel class Inquiry class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000254164"
+  },
+  {
+    "name": "USS Zhukov",
+    "category": "Ships",
+    "summary": "Registry NCC-26136. Vessel class Ambassador class.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003662"
+  },
+  {
+    "name": "Valdore",
+    "category": "Ships",
+    "summary": "Vessel class Valdore type. Operated by Romulan military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003437",
+    "related": [
+      "Romulan Star Empire"
+    ]
+  },
+  {
+    "name": "Verne",
+    "category": "Ships",
+    "summary": "Registry RS-47. Vessel class Type 6 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000030691"
+  },
+  {
+    "name": "Vetar",
+    "category": "Ships",
+    "summary": "Vessel class Galor class. Operated by Cardassian military.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000003004",
+    "related": [
+      "Cardassian Union"
+    ]
+  },
+  {
+    "name": "Voltaire",
+    "category": "Ships",
+    "summary": "Registry 03. Vessel class Type 15 shuttlepod.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013888"
+  },
+  {
+    "name": "Von Braun",
+    "category": "Ships",
+    "summary": "Registry 04. Vessel class Type 7 shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000013869"
+  },
+  {
+    "name": "Warrant",
+    "category": "Ships",
+    "summary": "Registry 4. Vessel class Takayama type shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000174856"
+  },
+  {
+    "name": "Woden",
+    "category": "Ships",
+    "summary": "Registry NCC-325. Vessel class Antares type.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000092999"
+  },
+  {
+    "name": "WSA 01",
+    "category": "Ships",
+    "summary": "Registry WSA 01. Vessel class Class C shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000250810"
+  },
+  {
+    "name": "YLT-3609",
+    "category": "Ships",
+    "summary": "Registry YLT-3069. Vessel class Yridian shuttle.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000102090"
+  },
+  {
+    "name": "Yorkshire",
+    "category": "Ships",
+    "summary": "Registry NCC-330. Vessel class Antares type. Affiliated with United Federation of Planets.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000001808",
+    "related": [
+      "United Federation of Planets"
+    ]
+  },
+  {
+    "name": "Yosemite",
+    "category": "Ships",
+    "summary": "Registry NCC-75567. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000258112"
+  },
+  {
+    "name": "Yosemite II",
+    "category": "Ships",
+    "summary": "Registry NCC-75567. Vessel class Type 6A shuttlecraft.",
+    "source": "https://stapi.co/api/v1/rest/spacecraft?uid=SRMA0000282424"
+  },
+  {
+    "name": "Abronian",
+    "category": "Species",
+    "summary": "Native to Abronian homeworld. Known traits include telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000274634"
+  },
+  {
+    "name": "Acamarian",
+    "category": "Species",
+    "summary": "Native to Acamar III in the Beta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002006",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Aenar",
+    "category": "Species",
+    "summary": "Native to Andoria in the Alpha Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000015901",
+    "related": [
+      "Andoria",
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Akaali",
+    "category": "Species",
+    "summary": "Native to Akaali homeworld in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000020499",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Akoszonam",
+    "category": "Species",
+    "summary": "Native to Akoszonam homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000258691"
+  },
+  {
+    "name": "Akritirian",
+    "category": "Species",
+    "summary": "Native to Akritiri in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002031",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Aksani",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000070806",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Aldean",
+    "category": "Species",
+    "summary": "Native to Aldea. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002033"
+  },
+  {
+    "name": "Allasomorph",
+    "category": "Species",
+    "summary": "Native to Daled IV. Known traits include humanoid, shapeshifting.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010061"
+  },
+  {
+    "name": "Alshain",
+    "category": "Species",
+    "summary": "Native to Alshain IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000274152"
+  },
+  {
+    "name": "Angosian",
+    "category": "Species",
+    "summary": "Native to Angosia III. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000000132"
+  },
+  {
+    "name": "Ankari",
+    "category": "Species",
+    "summary": "Native to Ankari homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000059858",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Annari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007587",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Antarian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000024513",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Antedian",
+    "category": "Species",
+    "summary": "Native to Antede III. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002040"
+  },
+  {
+    "name": "Antican",
+    "category": "Species",
+    "summary": "Native to Antica. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002041"
+  },
+  {
+    "name": "Apergosian",
+    "category": "Species",
+    "summary": "Native to Apergos. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000270387"
+  },
+  {
+    "name": "Ardanan",
+    "category": "Species",
+    "summary": "Native to Ardana in the Beta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023826",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Areore",
+    "category": "Species",
+    "summary": "Native to Areolus in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000283802",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Argelian",
+    "category": "Species",
+    "summary": "Native to Argelius II in the Beta Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004887",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Arkarian",
+    "category": "Species",
+    "summary": "Native to Arkaria. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014944"
+  },
+  {
+    "name": "Arretan",
+    "category": "Species",
+    "summary": "Native to Arret. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000064936"
+  },
+  {
+    "name": "Arrithean",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000013964",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Atrean",
+    "category": "Species",
+    "summary": "Native to Atrea IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000049869"
+  },
+  {
+    "name": "B'omar",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006091",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ba'Neth",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000229860",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Banea",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006095",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Barkonian",
+    "category": "Species",
+    "summary": "Native to Barkon IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007157"
+  },
+  {
+    "name": "Barzan",
+    "category": "Species",
+    "summary": "Native to Barzan II in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000028816",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Benkaran",
+    "category": "Species",
+    "summary": "Native to Delta Quadrant in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007588",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Benthan",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000021727",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Beta Annari",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid, reptilian.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000252570",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Betan",
+    "category": "Species",
+    "summary": "Native to Beta III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000051844"
+  },
+  {
+    "name": "Bolian",
+    "category": "Species",
+    "summary": "Native to Bolarus IX in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003286",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Boraalan",
+    "category": "Species",
+    "summary": "Native to Boraal II. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010856"
+  },
+  {
+    "name": "Boray",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012772",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Botha",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006439",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Brekkian",
+    "category": "Species",
+    "summary": "Native to Brekka. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000026662"
+  },
+  {
+    "name": "Brenari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012774",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Briori",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006411",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Brunali",
+    "category": "Species",
+    "summary": "Native to Brunali homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000013277",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Caatati",
+    "category": "Species",
+    "summary": "Native to Caatati homeworld in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011717",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Caldonian",
+    "category": "Species",
+    "summary": "Native to Caldonia. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000019234"
+  },
+  {
+    "name": "Cancri",
+    "category": "Species",
+    "summary": "Native to Cancri IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000229121"
+  },
+  {
+    "name": "Capellan",
+    "category": "Species",
+    "summary": "Native to Capella IV in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014838",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Catullan",
+    "category": "Species",
+    "summary": "Native to Catulla. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000093442"
+  },
+  {
+    "name": "Chalnoth",
+    "category": "Species",
+    "summary": "Native to Chalna. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010062"
+  },
+  {
+    "name": "Chessu",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000080988",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Chokuzan",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000073150",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Coridanite",
+    "category": "Species",
+    "summary": "Native to Coridan in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004651",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Cravic",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006396",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Crepusculan",
+    "category": "Species",
+    "summary": "Native to Crepusculan homeworld.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000226282"
+  },
+  {
+    "name": "Cymari",
+    "category": "Species",
+    "summary": "Native to Cymari homeworld in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000275851",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Delbian",
+    "category": "Species",
+    "summary": "Native to Delb II. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000090359"
+  },
+  {
+    "name": "Deleb",
+    "category": "Species",
+    "summary": "Native to Persephone III in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000280517",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Deltan",
+    "category": "Species",
+    "summary": "Native to Delta IV in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000000796",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Devore",
+    "category": "Species",
+    "summary": "Native to Devore homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011276",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Dinaali",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023943",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Douwd",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid, noncorporeal, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000016525",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Dralian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000024954",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Dramen",
+    "category": "Species",
+    "summary": "Native to Dramia. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000198025"
+  },
+  {
+    "name": "Drayan",
+    "category": "Species",
+    "summary": "Native to Drayan II in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007912",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Dreman",
+    "category": "Species",
+    "summary": "Native to Benev Selec. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006861"
+  },
+  {
+    "name": "Drookmani",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000259531",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Druoda",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000016164",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Dulainian",
+    "category": "Species",
+    "summary": "Native to Dulaine. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000282746"
+  },
+  {
+    "name": "Edo",
+    "category": "Species",
+    "summary": "Native to Rubicun III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006877"
+  },
+  {
+    "name": "Edosian",
+    "category": "Species",
+    "summary": "Native to Edos in the Alpha Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000019031",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Ekosian",
+    "category": "Species",
+    "summary": "Native to Ekos. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017004"
+  },
+  {
+    "name": "Elasian",
+    "category": "Species",
+    "summary": "Native to Elas in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009100",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Elaysian",
+    "category": "Species",
+    "summary": "Native to Elaysian homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009362"
+  },
+  {
+    "name": "Eminian",
+    "category": "Species",
+    "summary": "Native to Eminiar VII in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000028831",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Enaran",
+    "category": "Species",
+    "summary": "Native to Enara Prime in the Delta Quadrant. Known traits include humanoid, telepathic, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009393",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Enderprizian",
+    "category": "Species",
+    "summary": "Native to Planet 0042692. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000284923"
+  },
+  {
+    "name": "Entaban",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000054534",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Entharan",
+    "category": "Species",
+    "summary": "Native to Delta Quadrant in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000021728",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Etanian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009629",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Evora",
+    "category": "Species",
+    "summary": "Native to Evora homeworld. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005921"
+  },
+  {
+    "name": "Fabrini",
+    "category": "Species",
+    "summary": "Native to Fabrini homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012856"
+  },
+  {
+    "name": "Farian",
+    "category": "Species",
+    "summary": "Native to Farius Prime. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017428"
+  },
+  {
+    "name": "Fesoj",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000256975",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Finnean",
+    "category": "Species",
+    "summary": "Native to Finnea Prime. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000058352"
+  },
+  {
+    "name": "Galardonian",
+    "category": "Species",
+    "summary": "Native to Galardon. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000258157"
+  },
+  {
+    "name": "Garan",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009525",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Garenor",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000064162",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Gelrakian",
+    "category": "Species",
+    "summary": "Native to Gelrak V. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000258909"
+  },
+  {
+    "name": "Gideon",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000059675",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Greek god",
+    "category": "Species",
+    "summary": "Native to Pollux IV in the Alpha Quadrant. Known traits include humanoid, noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000013341",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Haakonian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011769",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Halkan",
+    "category": "Species",
+    "summary": "Native to Halkan homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009076"
+  },
+  {
+    "name": "Hanonian",
+    "category": "Species",
+    "summary": "Native to Hanon IV in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000059418",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Hazari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010737",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Hekaran",
+    "category": "Species",
+    "summary": "Native to Hekaras II. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018322"
+  },
+  {
+    "name": "Hur'q",
+    "category": "Species",
+    "summary": "Found in the Gamma Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000070337",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Iconians",
+    "category": "Species",
+    "summary": "Native to Iconia in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000000735",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Ilari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009398",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ilidarian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012512",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Imhotep",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000025677",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Iotian",
+    "category": "Species",
+    "summary": "Native to Sigma Iotia II in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000000682",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Iyaaran",
+    "category": "Species",
+    "summary": "Native to Iyar. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018320"
+  },
+  {
+    "name": "Jarada",
+    "category": "Species",
+    "summary": "Native to Jaradan sector in the Alpha Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014921",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Jelinian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000069904",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Jye",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023586",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kadi",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000035496",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kaelon",
+    "category": "Species",
+    "summary": "Native to Kaelon II. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018313"
+  },
+  {
+    "name": "Kalandan",
+    "category": "Species",
+    "summary": "Native to Kalandan homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000026218"
+  },
+  {
+    "name": "Kalar",
+    "category": "Species",
+    "summary": "Native to Rigel VII in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004571",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Kantare",
+    "category": "Species",
+    "summary": "Found in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018928",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Kelvan",
+    "category": "Species",
+    "summary": "Native to Kelva. Known traits include humanoid, shapeshifting, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005509"
+  },
+  {
+    "name": "Kesat",
+    "category": "Species",
+    "summary": "Native to Kesat homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000053849",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kesprytt",
+    "category": "Species",
+    "summary": "Native to Kesprytt III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022483"
+  },
+  {
+    "name": "Khwopian",
+    "category": "Species",
+    "summary": "Native to Khwopa.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000260244"
+  },
+  {
+    "name": "Kiley",
+    "category": "Species",
+    "summary": "Native to Kiley 279 in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000280179",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Kinbori",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012546",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Klaestron",
+    "category": "Species",
+    "summary": "Native to Klaestron IV in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018305",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Kmada",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012499",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kobali",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000013798",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kobliad",
+    "category": "Species",
+    "summary": "Native to Kobliad system in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000177306",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Koinonian",
+    "category": "Species",
+    "summary": "Native to Koinonian homeworld in the Alpha Quadrant. Known traits include noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000256840",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Kolaran",
+    "category": "Species",
+    "summary": "Native to Kolarus III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022705"
+  },
+  {
+    "name": "Kolhari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011759",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Komar",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014305",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kradin",
+    "category": "Species",
+    "summary": "Native to Delta Quadrant in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011719",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kraylor",
+    "category": "Species",
+    "summary": "Native to Kraylor homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017577",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kreetassan",
+    "category": "Species",
+    "summary": "Native to Kreetassa in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018316",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Kriosian",
+    "category": "Species",
+    "summary": "Native to Krios Prime in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023226",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Ktarian",
+    "category": "Species",
+    "summary": "Native to Ktaris. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000001264"
+  },
+  {
+    "name": "Kyrian",
+    "category": "Species",
+    "summary": "Native to Kyrian and Vaskan homeworld in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022639",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Kzinti",
+    "category": "Species",
+    "summary": "Native to Kzin in the Alpha Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000001831",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Lactran",
+    "category": "Species",
+    "summary": "Native to Lactra VII in the Alpha Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000035088",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Lapeerian",
+    "category": "Species",
+    "summary": "Native to Lapeeria. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000272909"
+  },
+  {
+    "name": "Ledosian",
+    "category": "Species",
+    "summary": "Native to Ledos in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005522",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ligonian",
+    "category": "Species",
+    "summary": "Native to Ligon II. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009901"
+  },
+  {
+    "name": "Lissepian",
+    "category": "Species",
+    "summary": "Native to Lissepia. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012113"
+  },
+  {
+    "name": "Lokirrim",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009856",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Loque'eque",
+    "category": "Species",
+    "summary": "Native to Loque'eque homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000019592"
+  },
+  {
+    "name": "Lumerian",
+    "category": "Species",
+    "summary": "Native to Lumerian homeworld. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000040743"
+  },
+  {
+    "name": "Lurian",
+    "category": "Species",
+    "summary": "Native to Luria. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009558"
+  },
+  {
+    "name": "Lyridian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012777",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Majalan",
+    "category": "Species",
+    "summary": "Native to Majalis. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000281318"
+  },
+  {
+    "name": "Malcorian",
+    "category": "Species",
+    "summary": "Native to Malcor III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017275"
+  },
+  {
+    "name": "Malkoth",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008717",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Malurian",
+    "category": "Species",
+    "summary": "Native to Malurian system in the Beta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011142",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Mari",
+    "category": "Species",
+    "summary": "Native to Mari homeworld in the Delta Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017290",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Markonian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000091971",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Mawasi",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008720",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Mazarite",
+    "category": "Species",
+    "summary": "Native to Mazar. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000160843"
+  },
+  {
+    "name": "Medusan",
+    "category": "Species",
+    "summary": "Native to Medusan homeworld. Known traits include noncorporeal, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000016891"
+  },
+  {
+    "name": "Melkot",
+    "category": "Species",
+    "summary": "Native to Melkotian planet. Known traits include telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018324"
+  },
+  {
+    "name": "Menk",
+    "category": "Species",
+    "summary": "Native to Valakis. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017951"
+  },
+  {
+    "name": "Mikhal Traveler",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009596",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Minosian",
+    "category": "Species",
+    "summary": "Native to Minos. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000016315"
+  },
+  {
+    "name": "Mintakan",
+    "category": "Species",
+    "summary": "Native to Mintaka III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010064"
+  },
+  {
+    "name": "Mislenite",
+    "category": "Species",
+    "summary": "Native to Mislen in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009388",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Mizarian",
+    "category": "Species",
+    "summary": "Native to Mizar II in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012475",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Monean",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000039527",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Mordanite",
+    "category": "Species",
+    "summary": "Native to Mordan IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000082533"
+  },
+  {
+    "name": "Morphinian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012547",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Mylean",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012548",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "N'Kree",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012500",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nakan",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000049399",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nasari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009689",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nassordin",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008433",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nausicaan",
+    "category": "Species",
+    "summary": "Native to Nausicaa in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002054",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Neanderthal",
+    "category": "Species",
+    "summary": "Native to Earth in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000052340",
+    "related": [
+      "Earth",
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Nechani",
+    "category": "Species",
+    "summary": "Native to Nechani homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000042458",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nezu",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009631",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nibiran",
+    "category": "Species",
+    "summary": "Native to Nibiru. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000174696"
+  },
+  {
+    "name": "Nihydron",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008721",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Norcadian",
+    "category": "Species",
+    "summary": "Native to Norcadia Prime in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012815",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Norvalen",
+    "category": "Species",
+    "summary": "Native to Norvalen homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000073405",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Numiri",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006096",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nuu'Bari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012773",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nygean",
+    "category": "Species",
+    "summary": "Native to Nygean homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005523",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Nyrian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006416",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ocampa",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005929",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ockmenian",
+    "category": "Species",
+    "summary": "Native to Ockmenic 9. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000284433"
+  },
+  {
+    "name": "Ornaran",
+    "category": "Species",
+    "summary": "Native to Ornara. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018334"
+  },
+  {
+    "name": "Overlooker",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005518",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ovion",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012771",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Pah-wraith",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006145",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Pahvan",
+    "category": "Species",
+    "summary": "Native to Pahvo in the Beta Quadrant. Known traits include noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000230086",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Palamarian",
+    "category": "Species",
+    "summary": "Native to Palamar. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000110852"
+  },
+  {
+    "name": "Pandronian",
+    "category": "Species",
+    "summary": "Native to Pandro. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000030092"
+  },
+  {
+    "name": "Paraagan",
+    "category": "Species",
+    "summary": "Native to Paraagan homeworld. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004182"
+  },
+  {
+    "name": "Parada/Paradan",
+    "category": "Species",
+    "summary": "Native to Parada system in the Gamma Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000026296",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Paxan",
+    "category": "Species",
+    "summary": "Native to Paxan homeworld. Known traits include noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022317"
+  },
+  {
+    "name": "Pelian",
+    "category": "Species",
+    "summary": "Native to Peliar Zel II in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018336",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Pendari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000024512",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Pensarkan",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000081943",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Phylosian",
+    "category": "Species",
+    "summary": "Native to Phylos in the Alpha Quadrant. Known traits include warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000019063",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Ponea",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008572",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Pralor",
+    "category": "Species",
+    "summary": "Native to Pralor homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006397",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Prime",
+    "category": "Species",
+    "summary": "Native to K'Tuevon Prime in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000260373",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Promellian",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000015271",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Provider",
+    "category": "Species",
+    "summary": "Native to Triskelion. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010456"
+  },
+  {
+    "name": "Qomar",
+    "category": "Species",
+    "summary": "Native to Qomar homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000033981",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Quarren",
+    "category": "Species",
+    "summary": "Native to Quarra in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014302",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "R'ongovian",
+    "category": "Species",
+    "summary": "Native to R'ongovia in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000281218",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Rakhari",
+    "category": "Species",
+    "summary": "Native to Rakhar in the Gamma Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000024669",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Rakosan",
+    "category": "Species",
+    "summary": "Native to Rakosa V in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008485",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ram Izad",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008722",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Ramatisian",
+    "category": "Species",
+    "summary": "Native to Ramatis III in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000105220",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Ramuran",
+    "category": "Species",
+    "summary": "Native to Ramura in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022458",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Reman",
+    "category": "Species",
+    "summary": "Native to Remus in the Beta Quadrant. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004696",
+    "related": [
+      "Remus",
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Rhino",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000284683",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Rigelian",
+    "category": "Species",
+    "summary": "Native to Rigel system. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000241006"
+  },
+  {
+    "name": "Rilnar",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004593",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Risian",
+    "category": "Species",
+    "summary": "Native to Risa in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000001890",
+    "related": [
+      "Risa",
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Rutian",
+    "category": "Species",
+    "summary": "Native to Rutia IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018830"
+  },
+  {
+    "name": "Sakari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009530",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Saltah'na",
+    "category": "Species",
+    "summary": "Found in the Gamma Quadrant. Known traits include telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000025769",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Satarran",
+    "category": "Species",
+    "summary": "Native to Sothis III. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018340"
+  },
+  {
+    "name": "Scalosian",
+    "category": "Species",
+    "summary": "Native to Scalos. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000028962"
+  },
+  {
+    "name": "Scrubble",
+    "category": "Species",
+    "summary": "Native to Jengus IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000282955"
+  },
+  {
+    "name": "Selay",
+    "category": "Species",
+    "summary": "Native to Beta Renner system. Known traits include humanoid, reptilian, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012653"
+  },
+  {
+    "name": "Serosian",
+    "category": "Species",
+    "summary": "Native to Seros in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014046",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Sheliak",
+    "category": "Species",
+    "summary": "Native to Sheliak homeworld. Known traits include warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000001066"
+  },
+  {
+    "name": "Shivolians",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007064",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Sikarian",
+    "category": "Species",
+    "summary": "Native to Sikaris in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006105",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Skrreea",
+    "category": "Species",
+    "summary": "Found in the Gamma Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018375",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Solari",
+    "category": "Species",
+    "summary": "Native to Solais V. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000056995"
+  },
+  {
+    "name": "Species 10026",
+    "category": "Species",
+    "summary": "Native to Species 10026 homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000013369",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 116",
+    "category": "Species",
+    "summary": "Native to Species 116 homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003667",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 125",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000013966",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 149",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000021729",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 259",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011720",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 262",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009923",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 263",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009924",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 312",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014669",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 5174",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008354",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 571",
+    "category": "Species",
+    "summary": "Native to Delta Quadrant in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000064770",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 5973",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011918",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Species 6339",
+    "category": "Species",
+    "summary": "Native to Grid 124, Octant 22-theta in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009225",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Srivani",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014915",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Stakoron",
+    "category": "Species",
+    "summary": "Found in the Gamma Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000064340",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "T'Lani",
+    "category": "Species",
+    "summary": "Native to T'Lani Prime in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012655",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "T-Rogoran",
+    "category": "Species",
+    "summary": "Found in the Gamma Quadrant. Known traits include warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017481",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Tagran",
+    "category": "Species",
+    "summary": "Native to Tagra IV in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000037864",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Tak Tak",
+    "category": "Species",
+    "summary": "Native to Tak Tak homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008947",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Takaran",
+    "category": "Species",
+    "summary": "Native to Takara. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007472"
+  },
+  {
+    "name": "Takarian",
+    "category": "Species",
+    "summary": "Native to Takarian homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009390",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Takret",
+    "category": "Species",
+    "summary": "Native to Takret homeworld in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000030004",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Talarian",
+    "category": "Species",
+    "summary": "Native to Talarian homeworld in the Alpha Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003563",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Tandaran",
+    "category": "Species",
+    "summary": "Native to Tandar Prime. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004200"
+  },
+  {
+    "name": "Tanugan",
+    "category": "Species",
+    "summary": "Native to Tanuga IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023455"
+  },
+  {
+    "name": "Tarchanne",
+    "category": "Species",
+    "summary": "Native to Tarchannen III in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000049057",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Tarellian",
+    "category": "Species",
+    "summary": "Native to Tarella. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010720"
+  },
+  {
+    "name": "Taresian",
+    "category": "Species",
+    "summary": "Native to Taresia in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000047625",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Tarkalean",
+    "category": "Species",
+    "summary": "Native to Tarkalea. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012783"
+  },
+  {
+    "name": "Tarkan",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000054535",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Teenaxi",
+    "category": "Species",
+    "summary": "Native to Teenax.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000210995"
+  },
+  {
+    "name": "Telsian",
+    "category": "Species",
+    "summary": "Native to Telsius Prime in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011707",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Teplan",
+    "category": "Species",
+    "summary": "Native to Teplan homeworld in the Gamma Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000016600",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Terkellian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011760",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Terran",
+    "category": "Species",
+    "summary": "Native to Sol system in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000069090",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Terrellian",
+    "category": "Species",
+    "summary": "Found in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017314",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "The Children of Tama",
+    "category": "Species",
+    "summary": "Native to Sigma Tama IV. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000002148"
+  },
+  {
+    "name": "Tiburonian",
+    "category": "Species",
+    "summary": "Native to Tiburon in the Beta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000026266",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Tilonian",
+    "category": "Species",
+    "summary": "Native to Tilonus IV. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000033607"
+  },
+  {
+    "name": "Tosk",
+    "category": "Species",
+    "summary": "Native to Hunters' homeworld in the Gamma Quadrant. Known traits include humanoid, reptilian.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010489",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Trabe",
+    "category": "Species",
+    "summary": "Native to Trabe homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000007597",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Triannon",
+    "category": "Species",
+    "summary": "Native to Muratas Star Cluster. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005585"
+  },
+  {
+    "name": "Troyian",
+    "category": "Species",
+    "summary": "Native to Troyius in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000009099",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Turei",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000014522",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Tyran",
+    "category": "Species",
+    "summary": "Native to Tyrus VII. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000088584"
+  },
+  {
+    "name": "Ullian",
+    "category": "Species",
+    "summary": "Native to Ullian homeworld. Known traits include humanoid, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010863"
+  },
+  {
+    "name": "Vaalian",
+    "category": "Species",
+    "summary": "Native to Gamma Trianguli VI in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000048495",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Valakian",
+    "category": "Species",
+    "summary": "Native to Valakis. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018157"
+  },
+  {
+    "name": "Valtese",
+    "category": "Species",
+    "summary": "Native to Valt Minor in the Beta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023475",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Varalan",
+    "category": "Species",
+    "summary": "Native to Varala in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000059234",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Varro",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000026490",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vaskan",
+    "category": "Species",
+    "summary": "Native to Kyrian and Vaskan homeworld in the Delta Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022640",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vau N'Akat",
+    "category": "Species",
+    "summary": "Native to Solum in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000273351",
+    "related": [
+      "Solum",
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vendorian",
+    "category": "Species",
+    "summary": "Native to Vendor in the Beta Quadrant. Known traits include humanoid, shapeshifting.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011671",
+    "related": [
+      "Beta Quadrant"
+    ]
+  },
+  {
+    "name": "Ventaxian",
+    "category": "Species",
+    "summary": "Native to Ventax II. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012658"
+  },
+  {
+    "name": "Verathan",
+    "category": "Species",
+    "summary": "Found in the Gamma Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010404",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Vhnori",
+    "category": "Species",
+    "summary": "Native to Vhnori homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017208",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vian",
+    "category": "Species",
+    "summary": "Native to Minara. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023938"
+  },
+  {
+    "name": "Vissian",
+    "category": "Species",
+    "summary": "Native to Vissia. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000018326"
+  },
+  {
+    "name": "Vojean",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000070739",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vok'sha",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000012657",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vori",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011718",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Vostigye",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000010988",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Voth",
+    "category": "Species",
+    "summary": "Native to Earth in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000005184",
+    "related": [
+      "Earth",
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Wadi",
+    "category": "Species",
+    "summary": "Native to Wadi homeworld in the Gamma Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000011321",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Wraith",
+    "category": "Species",
+    "summary": "Native to Dakala. Known traits include humanoid, shapeshifting, telepathic.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000019561"
+  },
+  {
+    "name": "Wyngari",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000070737",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Wysanti",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008728",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Xahean",
+    "category": "Species",
+    "summary": "Native to Xahea in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000239685",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Xindi-Aquatic",
+    "category": "Species",
+    "summary": "Native to Xindus.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003448"
+  },
+  {
+    "name": "Xindi-Arboreal",
+    "category": "Species",
+    "summary": "Native to Xindus. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003953"
+  },
+  {
+    "name": "Xindi-Insectoid",
+    "category": "Species",
+    "summary": "Native to Xindus in the Alpha Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003402",
+    "related": [
+      "Alpha Quadrant"
+    ]
+  },
+  {
+    "name": "Xindi-Primate",
+    "category": "Species",
+    "summary": "Native to Xindus. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003669"
+  },
+  {
+    "name": "Xindi-Reptilian",
+    "category": "Species",
+    "summary": "Native to Xindus. Known traits include humanoid, reptilian.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000003671"
+  },
+  {
+    "name": "Xyrillian",
+    "category": "Species",
+    "summary": "Native to Xyrillian homeworld. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000006298"
+  },
+  {
+    "name": "Yaderan",
+    "category": "Species",
+    "summary": "Native to Yadera Prime in the Gamma Quadrant. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000022716",
+    "related": [
+      "Gamma Quadrant"
+    ]
+  },
+  {
+    "name": "Yallitian",
+    "category": "Species",
+    "summary": "Found in the Delta Quadrant.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000017021",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Yridian",
+    "category": "Species",
+    "summary": "Native to Yridian homeworld. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000004595"
+  },
+  {
+    "name": "Zahl",
+    "category": "Species",
+    "summary": "Native to Zahl homeworld in the Delta Quadrant. Known traits include humanoid.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000008724",
+    "related": [
+      "Delta Quadrant"
+    ]
+  },
+  {
+    "name": "Zetarian",
+    "category": "Species",
+    "summary": "Native to Zetar. Known traits include humanoid, noncorporeal.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000023987"
+  },
+  {
+    "name": "Zibalian",
+    "category": "Species",
+    "summary": "Native to Theta Zibal III. Known traits include humanoid, warp-capable.",
+    "source": "https://stapi.co/api/v1/rest/species?uid=SPMA0000025179"
+  }
+]

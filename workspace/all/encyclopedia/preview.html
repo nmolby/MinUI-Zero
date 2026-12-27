@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Trek Encyclopedia</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --background: #0c1724;
+    --panel: #182c40;
+    --line: #354d60;
+    --ink: #eff5f7;
+    --soft: #abc5d7;
+    --accent: #77e0d3;
+    font: 17px/1.5 system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--ink); }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  header, main { max-width: 900px; margin: 0 auto; padding: 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .brand { color: var(--accent); font-size: 14px; font-weight: 750; letter-spacing: .13em; text-decoration: none; }
+  nav { display: flex; align-items: center; gap: 18px; }
+  nav a { color: var(--soft); text-decoration: none; }
+  nav a:hover, nav a[aria-current] { color: var(--accent); }
+  main { padding-top: 16px; }
+  h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 6px 0 25px; letter-spacing: -.035em; }
+  h2 { font-size: 22px; margin: 32px 0 12px; }
+  p { max-width: 54ch; }
+  .eyebrow { color: var(--accent); font-weight: 650; margin: 0; }
+  .muted, small, figcaption { color: var(--soft); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .list li + li { margin-top: 5px; }
+  .row {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+    padding: 11px 15px; border-radius: 5px; background: var(--panel);
+    color: var(--ink); text-decoration: none; font-weight: 550;
+    border-left: 3px solid transparent;
+  }
+  .row:hover { border-color: var(--accent); background: #223c54; }
+  .row small { font-weight: 450; text-align: right; }
+  .year { color: var(--accent); font-variant-numeric: tabular-nums; margin-right: 10px; }
+  .article-body { display: flex; gap: 28px; align-items: flex-start; }
+  .prose { flex: 1; min-width: 0; font-size: 1.12rem; }
+  .prose p:first-child { margin-top: 0; }
+  .prose p:last-child { margin-bottom: 0; }
+  figure { margin: 0; max-width: 180px; flex: 0 0 auto; }
+  figure img { display: block; max-width: 100%; max-height: 230px; border-radius: 4px; }
+  figcaption { font-size: 13px; margin-top: 7px; }
+  .source { display: inline-block; margin: 24px 0; font-size: 14px; }
+  form { display: flex; gap: 10px; margin-bottom: 26px; }
+  input, button { font: inherit; border: 1px solid var(--line); border-radius: 5px; padding: 8px 12px; }
+  input { width: min(100%, 360px); background: var(--background); color: var(--ink); }
+  button { background: var(--panel); color: var(--accent); cursor: pointer; }
+  @media (max-width: 490px) {
+    .grid { grid-template-columns: 1fr; }
+    .article-body { flex-direction: column; }
+  }
+</style>
+<header>
+  <a class="brand" href="#/">STAR TREK</a>
+  <nav aria-label="Encyclopedia">
+    <a href="#/" data-section="home">Browse</a>
+    <a href="#/episodes" data-section="episodes">Episodes</a>
+    <a href="#/timelines" data-section="timelines">Timelines</a>
+  </nav>
+</header>
+<main id="content"></main>
+<script type="application/json" id="catalog">{{CATALOG}}</script>
+<script>
+  const data = JSON.parse(document.querySelector("#catalog").textContent);
+  const content = document.querySelector("#content");
+  const entries = data.rows.map((entry, id) => ({...entry, id}));
+  const categories = Object.fromEntries(data.categories.map(category => [category, []]));
+  const episodes = new Map();
+  for (const entry of entries) {
+    if (entry.show === undefined) {
+      categories[entry.category].push(entry);
+    } else {
+      const key = `${entry.show}/${entry.season}`;
+      if (!episodes.has(key)) episodes.set(key, []);
+      episodes.get(key).push(entry);
+    }
+  }
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function link(text, href, className) {
+    const node = element("a", text, className);
+    node.href = href;
+    return node;
+  }
+
+  function title(name, section) {
+    if (section) content.append(element("p", section, "eyebrow"));
+    content.append(element("h1", name));
+    document.title = `${name} · Star Trek`;
+  }
+
+  function list(items, grid = false) {
+    const ul = element("ul", null, grid ? "grid" : "list");
+    for (const {name, href, detail, year} of items) {
+      const li = element("li");
+      const row = link(null, href, "row");
+      const label = element("span");
+      if (year) label.append(element("span", String(year), "year"));
+      label.append(document.createTextNode(name));
+      row.append(label);
+      if (detail) row.append(element("small", detail));
+      li.append(row);
+      ul.append(li);
+    }
+    content.append(ul);
+  }
+
+  function articleLink(entry, detail, year) {
+    return {name: entry.name, href: `#/entry/${entry.id}`, detail, year};
+  }
+
+  function episodeLabel(entry) {
+    return entry.season === 0 ? "Pilot" : `S${entry.season} E${String(entry.episode).padStart(2, "0")}`;
+  }
+
+  function searchBox(query = "") {
+    const form = element("form");
+    const input = element("input");
+    input.type = "search";
+    input.value = query;
+    input.placeholder = "Find a person, ship, episode…";
+    input.setAttribute("aria-label", "Search the encyclopedia");
+    form.append(input, element("button", "Search"));
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      location.hash = input.value.trim() ? `#/search/${encodeURIComponent(input.value.trim())}` : "#/";
+    });
+    content.append(form);
+  }
+
+  function home() {
+    title("Encyclopedia");
+    searchBox();
+    const choices = [
+      {name: "Episodes", href: "#/episodes"},
+      {name: "Timelines", href: "#/timelines"},
+      ...data.categories.map(name => ({name, href: `#/category/${encodeURIComponent(name)}`})),
+    ];
+    list(choices, true);
+  }
+
+  function showEpisodeIndex() {
+    title("Episodes");
+    list(data.shows.map((show, id) => ({name: show.name, href: `#/episodes/${id}`})), true);
+  }
+
+  function showSeasonIndex(show, id) {
+    title(show.name, "Episodes");
+    list(show.seasons.map(season => ({
+      name: season ? `Season ${season}` : "Pilot",
+      href: `#/episodes/${id}/${season}`,
+    })), true);
+  }
+
+  function showEpisodeList(show, season, listEntries) {
+    title(season ? `Season ${season}` : "Pilot", show.name);
+    list(listEntries.map(entry => articleLink(entry, episodeLabel(entry))));
+  }
+
+  function showTimeline(name, timeline) {
+    title(name, "In-universe timeline");
+    list(timeline.map(([year, id]) => articleLink(entries[id], null, year)));
+  }
+
+  function showArticle(entry) {
+    const section = entry.show === undefined ? entry.category : `${data.shows[entry.show].name} · ${episodeLabel(entry)}`;
+    title(entry.name, section);
+    if (entry.aired) content.append(element("p", `First aired ${entry.aired}`, "muted"));
+    const body = element("div", null, "article-body");
+    const prose = element("div", null, "prose");
+    for (const paragraph of entry.details || (entry.summary ? [entry.summary] : [])) {
+      prose.append(element("p", paragraph));
+    }
+    body.append(prose);
+
+    const photo = entry.show === undefined ? data.photos[entry.category]?.[entry.name] : null;
+    if (photo) {
+      const figure = element("figure");
+      const image = element("img");
+      image.src = photo.data;
+      image.alt = photo.caption;
+      const caption = element("figcaption");
+      caption.append(document.createTextNode(`${photo.caption} · `), link(photo.credit, photo.source));
+      caption.title = photo.license;
+      figure.append(image, caption);
+      body.append(figure);
+    }
+    content.append(body);
+
+    if (entry.links.length) {
+      content.append(element("h2", "Related entries"));
+      list(entry.links.map(([id, label]) => articleLink(entries[id], label || entries[id].category)));
+    }
+    if (entry.source) content.append(link("Reference", entry.source, "source"));
+  }
+
+  function render() {
+    content.replaceChildren();
+    const [section, key, sub] = location.hash.slice(2).split("/").map(value => {
+      try { return decodeURIComponent(value); } catch { return ""; }
+    });
+    for (const item of document.querySelectorAll("nav a")) {
+      if (item.dataset.section === (section || "home")) item.setAttribute("aria-current", "page");
+      else item.removeAttribute("aria-current");
+    }
+
+    if (!section) home();
+    else if (section === "category" && Object.hasOwn(categories, key)) {
+      title(key);
+      list(categories[key].map(entry => articleLink(entry)));
+    } else if (section === "episodes" && key === undefined) showEpisodeIndex();
+    else if (section === "episodes" && /^\d+$/.test(key) && data.shows[key]) {
+      const show = data.shows[key];
+      const group = episodes.get(`${key}/${sub}`);
+      if (group) showEpisodeList(show, Number(sub), group);
+      else showSeasonIndex(show, key);
+    } else if (section === "timelines" && key === undefined) {
+      title("Timelines");
+      list(Object.keys(data.timelines).map(name => ({name, href: `#/timelines/${encodeURIComponent(name)}`})), true);
+    } else if (section === "timelines" && Object.hasOwn(data.timelines, key)) {
+      showTimeline(key, data.timelines[key]);
+    } else if (section === "entry" && /^\d+$/.test(key) && entries[key]) showArticle(entries[key]);
+    else if (section === "search" && key) {
+      title("Search");
+      searchBox(key);
+      const words = key.toLocaleLowerCase().split(/\s+/);
+      const results = entries.filter(entry => words.every(word => entry.name.toLocaleLowerCase().includes(word)));
+      content.append(element("p", `${results.length} matching entries`, "muted"));
+      list(results.map(entry => articleLink(entry, entry.show === undefined ? entry.category : data.shows[entry.show].name)));
+    } else home();
+
+    window.scrollTo(0, 0);
+  }
+
+  addEventListener("hashchange", render);
+  render();
+</script>
+</html>

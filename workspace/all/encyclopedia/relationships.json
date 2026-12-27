@@ -1,0 +1,2774 @@
+[
+  [
+    "James T. Kirk",
+    "Commanded",
+    "Enterprise (NCC-1701)",
+    "Captain",
+    3
+  ],
+  [
+    "Spock",
+    "First officer aboard",
+    "Enterprise (NCC-1701)",
+    "First officer",
+    3
+  ],
+  [
+    "Leonard McCoy",
+    "Served aboard",
+    "Enterprise (NCC-1701)",
+    "Chief medical officer",
+    3
+  ],
+  [
+    "Christopher Pike",
+    "Commanded",
+    "Enterprise (NCC-1701, Pike)",
+    "Captain",
+    3
+  ],
+  [
+    "Jean-Luc Picard",
+    "Commanded",
+    "Enterprise-D",
+    "Captain",
+    3
+  ],
+  [
+    "Enterprise-D",
+    "Successor",
+    "Enterprise-E",
+    "Predecessor",
+    3
+  ],
+  [
+    "Jean-Luc Picard",
+    "Commanded",
+    "Enterprise-E",
+    "Captain",
+    3
+  ],
+  [
+    "William Riker",
+    "First officer aboard",
+    "Enterprise-D",
+    "First officer",
+    3
+  ],
+  [
+    "Data",
+    "Served aboard",
+    "Enterprise-D",
+    "Operations officer",
+    3
+  ],
+  [
+    "Benjamin Sisko",
+    "Commanded",
+    "Deep Space Nine",
+    "Commander",
+    3
+  ],
+  [
+    "Benjamin Sisko",
+    "Commanded",
+    "Defiant (NX-74205)",
+    "Captain",
+    3
+  ],
+  [
+    "Deep Space Nine",
+    "Near",
+    "Bajor",
+    "Nearby station",
+    3
+  ],
+  [
+    "Deep Space Nine",
+    "Guards",
+    "Bajoran wormhole",
+    "Nearby station",
+    3
+  ],
+  [
+    "Bajoran wormhole",
+    "Gateway to",
+    "Gamma Quadrant",
+    "Reached through",
+    3
+  ],
+  [
+    "Bajoran wormhole",
+    "Home of",
+    "Prophets",
+    "Home",
+    3
+  ],
+  [
+    "Kira Nerys",
+    "Served aboard",
+    "Deep Space Nine",
+    "First officer",
+    3
+  ],
+  [
+    "Kathryn Janeway",
+    "Commanded",
+    "Voyager",
+    "Captain",
+    3
+  ],
+  [
+    "Voyager",
+    "Stranded in",
+    "Delta Quadrant",
+    "Explored by",
+    3
+  ],
+  [
+    "Seven of Nine",
+    "Former member",
+    "Borg Collective",
+    "Former drone",
+    3
+  ],
+  [
+    "Seven of Nine",
+    "Commanded",
+    "Enterprise-G",
+    "Captain",
+    3
+  ],
+  [
+    "Jonathan Archer",
+    "Commanded",
+    "Enterprise (NX-01)",
+    "Captain",
+    3
+  ],
+  [
+    "Carol Freeman",
+    "Commanded",
+    "Cerritos",
+    "Captain",
+    3
+  ],
+  [
+    "Discovery",
+    "Uses",
+    "Spore drive",
+    "Installed on",
+    3
+  ],
+  [
+    "Phoenix",
+    "Pilot",
+    "Zefram Cochrane",
+    "Piloted",
+    3
+  ],
+  [
+    "Utopia Planitia",
+    "Located on",
+    "Mars",
+    "Shipyards",
+    3
+  ],
+  [
+    "Mars attack",
+    "Site",
+    "Utopia Planitia",
+    "Attack",
+    3
+  ],
+  [
+    "Mars attack",
+    "Led to",
+    "Federation synth ban",
+    "Caused by",
+    3
+  ],
+  [
+    "Khitomer massacre",
+    "Survivor",
+    "Worf",
+    "Survived",
+    3
+  ],
+  [
+    "Khan’s exile",
+    "Exile site",
+    "Ceti Alpha V",
+    "Exile",
+    3
+  ],
+  [
+    "Defiant arrives in the Mirror Universe",
+    "Vessel",
+    "Defiant (NCC-1764)",
+    "Crossing",
+    3
+  ],
+  [
+    "Destruction of Vulcan",
+    "Planet",
+    "Vulcan",
+    "Kelvin event",
+    3
+  ],
+  [
+    "James T. Kirk",
+    "Best friend",
+    "Spock",
+    "Best friend",
+    3
+  ],
+  [
+    "James T. Kirk",
+    "Close friend",
+    "Leonard McCoy",
+    "Chief physician",
+    3
+  ],
+  [
+    "Spock",
+    "Friendly rival",
+    "Leonard McCoy",
+    "Friendly rival",
+    2
+  ],
+  [
+    "James T. Kirk",
+    "Commanded",
+    "Enterprise-A",
+    "Captain",
+    3
+  ],
+  [
+    "James T. Kirk",
+    "Brother",
+    "Samuel Kirk",
+    "Brother",
+    1
+  ],
+  [
+    "James T. Kirk",
+    "Nemesis",
+    "Khan Noonien Singh",
+    "Nemesis",
+    3
+  ],
+  [
+    "James T. Kirk",
+    "Mentored",
+    "Hikaru Sulu",
+    "Helmsman",
+    2
+  ],
+  [
+    "Montgomery Scott",
+    "Chief engineer aboard",
+    "Enterprise (NCC-1701)",
+    "Chief engineer",
+    3
+  ],
+  [
+    "Montgomery Scott",
+    "Chief engineer aboard",
+    "Enterprise-A",
+    "Chief engineer",
+    2
+  ],
+  [
+    "Nyota Uhura",
+    "Served aboard",
+    "Enterprise (NCC-1701)",
+    "Communications officer",
+    3
+  ],
+  [
+    "Hikaru Sulu",
+    "Helmsman aboard",
+    "Enterprise (NCC-1701)",
+    "Helmsman",
+    3
+  ],
+  [
+    "Pavel Chekov",
+    "Served aboard",
+    "Enterprise (NCC-1701)",
+    "Navigator",
+    2
+  ],
+  [
+    "Janice Rand",
+    "Served aboard",
+    "Enterprise (NCC-1701)",
+    "Yeoman",
+    1
+  ],
+  [
+    "Christine Chapel",
+    "Served aboard",
+    "Enterprise (NCC-1701)",
+    "Nurse",
+    2
+  ],
+  [
+    "Christine Chapel",
+    "Romantically linked",
+    "Spock",
+    "Romantically linked",
+    2
+  ],
+  [
+    "Hikaru Sulu",
+    "Commanded",
+    "Excelsior",
+    "Captain",
+    3
+  ],
+  [
+    "Pavel Chekov",
+    "First officer aboard",
+    "Reliant",
+    "First officer",
+    2
+  ],
+  [
+    "Spock",
+    "Commanded",
+    "Enterprise-A",
+    "First officer",
+    2
+  ],
+  [
+    "Spock",
+    "Father",
+    "Sarek",
+    "Son",
+    3
+  ],
+  [
+    "Spock",
+    "Mother",
+    "Amanda Grayson",
+    "Son",
+    3
+  ],
+  [
+    "Sarek",
+    "Spouse",
+    "Amanda Grayson",
+    "Spouse",
+    2
+  ],
+  [
+    "Spock",
+    "Adoptive sister",
+    "Michael Burnham",
+    "Adoptive brother",
+    3
+  ],
+  [
+    "Sarek",
+    "Adopted",
+    "Michael Burnham",
+    "Adoptive father",
+    3
+  ],
+  [
+    "Amanda Grayson",
+    "Adopted",
+    "Michael Burnham",
+    "Adoptive mother",
+    2
+  ],
+  [
+    "Spock",
+    "Used",
+    "Vulcan katra",
+    "Carried katra",
+    2
+  ],
+  [
+    "Spock",
+    "Practiced",
+    "Vulcan mind meld",
+    "Practitioner",
+    2
+  ],
+  [
+    "Leonard McCoy",
+    "Carried",
+    "Vulcan katra",
+    "Stored in",
+    2
+  ],
+  [
+    "Spock",
+    "Died and revived",
+    "Genesis Planet",
+    "Revival site",
+    2
+  ],
+  [
+    "James T. Kirk",
+    "Stole",
+    "Bounty",
+    "Captained",
+    2
+  ],
+  [
+    "Khan Noonien Singh",
+    "Hijacked",
+    "Reliant",
+    "Commanded by",
+    3
+  ],
+  [
+    "Khan Noonien Singh",
+    "Used",
+    "Genesis Device",
+    "Deployed by",
+    2
+  ],
+  [
+    "Khan Noonien Singh",
+    "Leader of",
+    "Augments",
+    "Leader",
+    2
+  ],
+  [
+    "Khan Noonien Singh",
+    "Fought in",
+    "Eugenics Wars",
+    "Key figure",
+    2
+  ],
+  [
+    "Khan Noonien Singh",
+    "Ancestral link",
+    "La'an Noonien-Singh",
+    "Descendant",
+    2
+  ],
+  [
+    "Genesis Device",
+    "Created",
+    "Genesis Planet",
+    "Created by",
+    2
+  ],
+  [
+    "Genesis research project",
+    "Developed",
+    "Genesis Device",
+    "Project result",
+    2
+  ],
+  [
+    "Grissom",
+    "Surveyed",
+    "Genesis Planet",
+    "Survey vessel",
+    1
+  ],
+  [
+    "V’ger encounter",
+    "Involved",
+    "V'ger",
+    "Encountered entity",
+    2
+  ],
+  [
+    "V’ger encounter",
+    "Involved",
+    "Enterprise (NCC-1701)",
+    "Intercepted",
+    2
+  ],
+  [
+    "Whale probe encounter",
+    "Involved",
+    "Bounty",
+    "Time-travel vessel",
+    2
+  ],
+  [
+    "Khitomer peace conspiracy",
+    "Involved",
+    "Enterprise-A",
+    "Investigated by",
+    2
+  ],
+  [
+    "Khitomer peace conspiracy",
+    "Site",
+    "Camp Khitomer",
+    "Conspiracy site",
+    2
+  ],
+  [
+    "Praxis explosion",
+    "Triggered",
+    "Klingon-Federation peace talks",
+    "Catalyst for",
+    2
+  ],
+  [
+    "Praxis",
+    "Moon of",
+    "Qo'noS",
+    "Moon",
+    2
+  ],
+  [
+    "Praxis explosion",
+    "Destroyed",
+    "Praxis",
+    "Destroyed",
+    2
+  ],
+  [
+    "Battle of Donatu V",
+    "Fought between",
+    "Klingon Empire",
+    "Combatant",
+    1
+  ],
+  [
+    "Tholian Web incident",
+    "Trapped",
+    "Defiant (NCC-1764)",
+    "Trapped ship",
+    2
+  ],
+  [
+    "Mutara Nebula",
+    "Battle site",
+    "Reliant",
+    "Destroyed in",
+    2
+  ],
+  [
+    "Rura Penthe",
+    "Imprisoned",
+    "James T. Kirk",
+    "Prisoner",
+    1
+  ],
+  [
+    "Rura Penthe",
+    "Imprisoned",
+    "Leonard McCoy",
+    "Prisoner",
+    1
+  ],
+  [
+    "Sha Ka Ree",
+    "Destination of",
+    "Enterprise-A",
+    "Visited by",
+    1
+  ],
+  [
+    "Kobayashi Maru",
+    "Test taken by",
+    "James T. Kirk",
+    "Reprogrammed",
+    2
+  ],
+  [
+    "Enterprise (NX-01)",
+    "Successor",
+    "Enterprise (NCC-1701)",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise (NCC-1701, Pike)",
+    "Later commanded by",
+    "Enterprise (NCC-1701)",
+    "Earlier era",
+    2
+  ],
+  [
+    "Enterprise (NCC-1701)",
+    "Successor",
+    "Enterprise-A",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise-A",
+    "Successor",
+    "Enterprise-B",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise-B",
+    "Successor",
+    "Enterprise-C",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise-C",
+    "Successor",
+    "Enterprise-D",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise-E",
+    "Successor",
+    "Enterprise-F",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise-F",
+    "Successor",
+    "Enterprise-G",
+    "Predecessor",
+    3
+  ],
+  [
+    "Enterprise (NCC-1701)",
+    "Alternate counterpart",
+    "Kelvin Enterprise",
+    "Prime counterpart",
+    2
+  ],
+  [
+    "Enterprise-B",
+    "Class-mate",
+    "Excelsior",
+    "Lead ship",
+    1
+  ],
+  [
+    "Enterprise-C",
+    "Destroyed at",
+    "Battle of Narendra III",
+    "Site of loss",
+    2
+  ],
+  [
+    "Kelvin timeline divergence",
+    "Created",
+    "Kelvin Enterprise",
+    "Timeline ship",
+    2
+  ],
+  [
+    "Destruction of Vulcan",
+    "Caused by",
+    "Red matter",
+    "Weapon used",
+    2
+  ],
+  [
+    "Khan’s attack on Starfleet",
+    "Involved",
+    "Khan Noonien Singh",
+    "Attacker",
+    1
+  ],
+  [
+    "Jonathan Archer",
+    "Key figure in",
+    "Federation founding",
+    "Co-founder",
+    3
+  ],
+  [
+    "T'Pol",
+    "First officer aboard",
+    "Enterprise (NX-01)",
+    "First officer",
+    3
+  ],
+  [
+    "Charles Tucker III",
+    "Chief engineer aboard",
+    "Enterprise (NX-01)",
+    "Chief engineer",
+    3
+  ],
+  [
+    "Malcolm Reed",
+    "Tactical officer aboard",
+    "Enterprise (NX-01)",
+    "Armory officer",
+    2
+  ],
+  [
+    "Hoshi Sato",
+    "Served aboard",
+    "Enterprise (NX-01)",
+    "Communications officer",
+    2
+  ],
+  [
+    "Travis Mayweather",
+    "Helmsman aboard",
+    "Enterprise (NX-01)",
+    "Helmsman",
+    2
+  ],
+  [
+    "Phlox",
+    "Served aboard",
+    "Enterprise (NX-01)",
+    "Chief medical officer",
+    3
+  ],
+  [
+    "T'Pol",
+    "Close friend",
+    "Charles Tucker III",
+    "Romantically linked",
+    2
+  ],
+  [
+    "Jonathan Archer",
+    "Led response to",
+    "Xindi crisis",
+    "Commander",
+    3
+  ],
+  [
+    "Xindi crisis",
+    "Involved",
+    "Delphic Expanse",
+    "Region",
+    2
+  ],
+  [
+    "Xindi crisis",
+    "Directed by",
+    "Xindi Council",
+    "Instigator",
+    2
+  ],
+  [
+    "Earth-Romulan War",
+    "Led to",
+    "Federation founding",
+    "Catalyst for",
+    3
+  ],
+  [
+    "Earth-Romulan War",
+    "Established",
+    "Neutral Zone (Romulan)",
+    "Treaty border",
+    2
+  ],
+  [
+    "Federation founding",
+    "Created",
+    "United Federation of Planets",
+    "Founding event",
+    3
+  ],
+  [
+    "Coalition of Planets",
+    "Precursor to",
+    "United Federation of Planets",
+    "Successor",
+    2
+  ],
+  [
+    "Phoenix",
+    "Enabled",
+    "Earth’s First Contact",
+    "First warp ship",
+    3
+  ],
+  [
+    "Zefram Cochrane",
+    "Central figure in",
+    "Earth’s First Contact",
+    "Pioneer",
+    3
+  ],
+  [
+    "Earth’s First Contact",
+    "With",
+    "Vulcans",
+    "First contact species",
+    3
+  ],
+  [
+    "T'Pol",
+    "Member of",
+    "Vulcans",
+    "Species",
+    2
+  ],
+  [
+    "Phlox",
+    "Member of",
+    "Denobulans",
+    "Species",
+    2
+  ],
+  [
+    "Suliban Cabal",
+    "Antagonist of",
+    "Enterprise (NX-01)",
+    "Opposed",
+    2
+  ],
+  [
+    "Andorian Imperial Guard",
+    "Allied with",
+    "Jonathan Archer",
+    "Ally",
+    2
+  ],
+  [
+    "Michael Burnham",
+    "Commanded",
+    "Discovery",
+    "Captain",
+    3
+  ],
+  [
+    "Saru",
+    "Commanded",
+    "Discovery",
+    "Captain",
+    3
+  ],
+  [
+    "Gabriel Lorca",
+    "Commanded",
+    "Discovery",
+    "Captain",
+    2
+  ],
+  [
+    "Christopher Pike",
+    "Commanded",
+    "Discovery",
+    "Captain",
+    2
+  ],
+  [
+    "Michael Burnham",
+    "First officer aboard",
+    "Shenzhou",
+    "First officer",
+    2
+  ],
+  [
+    "Michael Burnham",
+    "Partner",
+    "Cleveland Booker",
+    "Partner",
+    2
+  ],
+  [
+    "Michael Burnham",
+    "Mother",
+    "Gabrielle Burnham",
+    "Daughter",
+    2
+  ],
+  [
+    "Paul Stamets",
+    "Spouse",
+    "Hugh Culber",
+    "Spouse",
+    3
+  ],
+  [
+    "Paul Stamets",
+    "Operated",
+    "Spore drive",
+    "Chief engineer",
+    3
+  ],
+  [
+    "Spore drive",
+    "Navigates",
+    "Mycelial network",
+    "Transit medium",
+    3
+  ],
+  [
+    "Hugh Culber",
+    "Served aboard",
+    "Discovery",
+    "Chief medical officer",
+    2
+  ],
+  [
+    "Sylvia Tilly",
+    "Served aboard",
+    "Discovery",
+    "Officer",
+    2
+  ],
+  [
+    "Adira Tal",
+    "Served aboard",
+    "Discovery",
+    "Officer",
+    2
+  ],
+  [
+    "Saru",
+    "Homeworld",
+    "Kaminar",
+    "Native",
+    2
+  ],
+  [
+    "Saru",
+    "Member of",
+    "Kelpiens",
+    "Species",
+    2
+  ],
+  [
+    "Battle at the Binary Stars",
+    "Involved",
+    "Shenzhou",
+    "Fought at",
+    3
+  ],
+  [
+    "Battle at the Binary Stars",
+    "Involved",
+    "Klingon Sarcophagus Ship",
+    "Flagship",
+    2
+  ],
+  [
+    "Control crisis",
+    "Led to",
+    "Discovery’s future journey",
+    "Triggered",
+    2
+  ],
+  [
+    "Discovery’s future journey",
+    "Carried",
+    "Discovery",
+    "Time-jumping ship",
+    2
+  ],
+  [
+    "Burn",
+    "Destroyed",
+    "Dilithium",
+    "Rendered inert",
+    2
+  ],
+  [
+    "Ni’Var",
+    "Formerly",
+    "Vulcan",
+    "Reunified world",
+    2
+  ],
+  [
+    "Una Chin-Riley",
+    "First officer aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "First officer",
+    3
+  ],
+  [
+    "Spock",
+    "Science officer aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "Science officer",
+    3
+  ],
+  [
+    "Joseph M'Benga",
+    "Served aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "Chief medical officer",
+    2
+  ],
+  [
+    "Erica Ortegas",
+    "Helmsman aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "Helmsman",
+    2
+  ],
+  [
+    "La'an Noonien-Singh",
+    "Security chief aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "Security chief",
+    2
+  ],
+  [
+    "Christine Chapel",
+    "Served aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "Nurse",
+    2
+  ],
+  [
+    "Nyota Uhura",
+    "Served aboard",
+    "Enterprise (NCC-1701, Pike)",
+    "Cadet/officer",
+    2
+  ],
+  [
+    "Una Chin-Riley",
+    "Member of",
+    "Illyrians",
+    "Species",
+    2
+  ],
+  [
+    "Christopher Pike",
+    "Visited",
+    "Talos IV",
+    "Detained on",
+    2
+  ],
+  [
+    "Talos IV",
+    "Home of",
+    "Talosians",
+    "Native",
+    2
+  ],
+  [
+    "Mount Seleya",
+    "Located on",
+    "Vulcan",
+    "Sacred mountain",
+    1
+  ],
+  [
+    "Vulcan Science Academy",
+    "Located on",
+    "Vulcan",
+    "Academy",
+    1
+  ],
+  [
+    "Romulan Star Empire",
+    "Capital",
+    "Romulus",
+    "Capital world",
+    2
+  ],
+  [
+    "Klingon Empire",
+    "Capital",
+    "Qo'noS",
+    "Homeworld",
+    2
+  ],
+  [
+    "United Federation of Planets",
+    "Capital",
+    "Earth",
+    "Capital world",
+    2
+  ],
+  [
+    "Starfleet",
+    "Military arm of",
+    "United Federation of Planets",
+    "Parent polity",
+    2
+  ],
+  [
+    "Geordi La Forge",
+    "Chief engineer aboard",
+    "Enterprise-D",
+    "Chief engineer",
+    3
+  ],
+  [
+    "Worf",
+    "Security chief aboard",
+    "Enterprise-D",
+    "Security chief",
+    3
+  ],
+  [
+    "Beverly Crusher",
+    "Chief medical officer",
+    "Enterprise-D",
+    "Served aboard",
+    3
+  ],
+  [
+    "Deanna Troi",
+    "Counselor aboard",
+    "Enterprise-D",
+    "Ship's counselor",
+    3
+  ],
+  [
+    "Tasha Yar",
+    "Security chief aboard",
+    "Enterprise-D",
+    "Served aboard",
+    2
+  ],
+  [
+    "Wesley Crusher",
+    "Served aboard",
+    "Enterprise-D",
+    "Acting ensign",
+    2
+  ],
+  [
+    "Guinan",
+    "Bartender aboard",
+    "Enterprise-D",
+    "Ten Forward host",
+    2
+  ],
+  [
+    "Ro Laren",
+    "Served aboard",
+    "Enterprise-D",
+    "Conn officer",
+    1
+  ],
+  [
+    "Miles O'Brien",
+    "Transporter chief on",
+    "Enterprise-D",
+    "Served aboard",
+    2
+  ],
+  [
+    "William Riker",
+    "First officer aboard",
+    "Enterprise-E",
+    "First officer",
+    2
+  ],
+  [
+    "Geordi La Forge",
+    "Chief engineer aboard",
+    "Enterprise-E",
+    "Chief engineer",
+    2
+  ],
+  [
+    "Deanna Troi",
+    "Counselor aboard",
+    "Enterprise-E",
+    "Ship's counselor",
+    2
+  ],
+  [
+    "Beverly Crusher",
+    "Chief medical officer",
+    "Enterprise-E",
+    "Served aboard",
+    2
+  ],
+  [
+    "Data",
+    "Served aboard",
+    "Enterprise-E",
+    "Operations officer",
+    2
+  ],
+  [
+    "Worf",
+    "Served aboard",
+    "Enterprise-E",
+    "Strategic operations",
+    2
+  ],
+  [
+    "William Riker",
+    "Commanded",
+    "USS Titan",
+    "Captain",
+    3
+  ],
+  [
+    "Deanna Troi",
+    "Served aboard",
+    "USS Titan",
+    "Counselor",
+    2
+  ],
+  [
+    "Jean-Luc Picard",
+    "Commanded",
+    "Stargazer",
+    "Former captain",
+    3
+  ],
+  [
+    "William Riker",
+    "Married to",
+    "Deanna Troi",
+    "Married to",
+    3
+  ],
+  [
+    "Beverly Crusher",
+    "Son",
+    "Wesley Crusher",
+    "Mother",
+    3
+  ],
+  [
+    "Beverly Crusher",
+    "Son",
+    "Jack Crusher",
+    "Mother",
+    3
+  ],
+  [
+    "Jean-Luc Picard",
+    "Son",
+    "Jack Crusher",
+    "Father",
+    3
+  ],
+  [
+    "Geordi La Forge",
+    "Daughter",
+    "Sydney La Forge",
+    "Father",
+    3
+  ],
+  [
+    "Lwaxana Troi",
+    "Daughter",
+    "Deanna Troi",
+    "Mother",
+    3
+  ],
+  [
+    "Geordi La Forge",
+    "Best friend of",
+    "Data",
+    "Best friend of",
+    3
+  ],
+  [
+    "Tasha Yar",
+    "Sister",
+    "Ishara Yar",
+    "Sister",
+    1
+  ],
+  [
+    "Jean-Luc Picard",
+    "Rival and foil to",
+    "Q",
+    "Tested",
+    3
+  ],
+  [
+    "Jean-Luc Picard",
+    "Old friend of",
+    "Guinan",
+    "Confidante of",
+    2
+  ],
+  [
+    "Guinan",
+    "Member of",
+    "El-Aurians",
+    "Notable member",
+    2
+  ],
+  [
+    "Deanna Troi",
+    "Member of",
+    "Betazoids",
+    "Notable member",
+    2
+  ],
+  [
+    "Lwaxana Troi",
+    "Ambassador of",
+    "Betazed",
+    "Homeworld of",
+    2
+  ],
+  [
+    "Betazed",
+    "Homeworld of",
+    "Betazoids",
+    "Native species",
+    2
+  ],
+  [
+    "Ro Laren",
+    "Member of",
+    "Bajorans",
+    "Notable member",
+    2
+  ],
+  [
+    "Data",
+    "Has",
+    "Positronic brain",
+    "Powers",
+    3
+  ],
+  [
+    "Data",
+    "Defended in",
+    "Measure of a Man hearing",
+    "Subject of",
+    3
+  ],
+  [
+    "Enterprise-D",
+    "Maiden mission",
+    "Farpoint mission",
+    "Flagship at",
+    2
+  ],
+  [
+    "Enterprise-D",
+    "Investigated",
+    "Pegasus",
+    "Secret cloak ship",
+    2
+  ],
+  [
+    "Pegasus",
+    "Tested illegal",
+    "Cloaking device",
+    "Mounted on",
+    2
+  ],
+  [
+    "Farpoint mission",
+    "Encountered",
+    "Farpoint creature",
+    "Saved in",
+    1
+  ],
+  [
+    "Jean-Luc Picard",
+    "Close ally of",
+    "Raffi Musiker",
+    "Served under",
+    2
+  ],
+  [
+    "Jean-Luc Picard",
+    "Hired",
+    "Cristóbal Rios",
+    "Piloted for",
+    2
+  ],
+  [
+    "Jean-Luc Picard",
+    "Protected",
+    "Soji Asha",
+    "Protégé of",
+    2
+  ],
+  [
+    "Jean-Luc Picard",
+    "Mentored",
+    "Elnor",
+    "Sworn shield to",
+    2
+  ],
+  [
+    "Cristóbal Rios",
+    "Captained",
+    "SS La Sirena",
+    "Captain",
+    2
+  ],
+  [
+    "Raffi Musiker",
+    "Served aboard",
+    "Enterprise-G",
+    "First officer",
+    2
+  ],
+  [
+    "Sydney La Forge",
+    "Helm officer on",
+    "Enterprise-G",
+    "Helmsman",
+    2
+  ],
+  [
+    "Jack Crusher",
+    "Served aboard",
+    "Enterprise-G",
+    "Special counselor",
+    2
+  ],
+  [
+    "Soji Asha",
+    "Born on",
+    "Coppelius",
+    "Homeworld of",
+    2
+  ],
+  [
+    "Coppelius",
+    "Refuge for",
+    "Synthetic life",
+    "Colony world",
+    2
+  ],
+  [
+    "Federation synth ban",
+    "Outlawed",
+    "Synthetic life",
+    "Banned by",
+    3
+  ],
+  [
+    "Daystrom Institute",
+    "Researched",
+    "Synthetic life",
+    "Developed at",
+    2
+  ],
+  [
+    "Jean-Luc Picard",
+    "Lead character in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    2
+  ],
+  [
+    "Seven of Nine",
+    "Main character in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    2
+  ],
+  [
+    "Raffi Musiker",
+    "Main character in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    1
+  ],
+  [
+    "Cristóbal Rios",
+    "Main character in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    1
+  ],
+  [
+    "Soji Asha",
+    "Main character in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    1
+  ],
+  [
+    "Elnor",
+    "Main character in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    1
+  ],
+  [
+    "Borg Queen",
+    "Antagonist in",
+    "Star Trek: Picard (2020–2023)",
+    "Features",
+    2
+  ],
+  [
+    "Q",
+    "Member of",
+    "Q Continuum",
+    "Prominent member",
+    3
+  ],
+  [
+    "Q",
+    "Sent Enterprise-D to",
+    "Borg incursion of 2365",
+    "Initiated",
+    2
+  ],
+  [
+    "Borg Queen",
+    "Leads",
+    "Borg Collective",
+    "Leader",
+    3
+  ],
+  [
+    "Borg Collective",
+    "Composed of",
+    "Borg",
+    "Hive mind of",
+    3
+  ],
+  [
+    "Borg Collective",
+    "Operates",
+    "Borg Cube",
+    "Primary warship",
+    3
+  ],
+  [
+    "Borg Collective",
+    "Operates",
+    "Borg Sphere",
+    "Auxiliary vessel",
+    2
+  ],
+  [
+    "Borg Collective",
+    "Controls",
+    "Borg transwarp hub",
+    "Transit network",
+    2
+  ],
+  [
+    "Borg Collective",
+    "Assimilates using",
+    "Borg nanoprobes",
+    "Assimilation agent",
+    3
+  ],
+  [
+    "Borg",
+    "Implanted with",
+    "Borg cortical implant",
+    "Neural hardware",
+    2
+  ],
+  [
+    "Borg Collective",
+    "Fought in",
+    "Battle of Sector 001",
+    "Invading force",
+    3
+  ],
+  [
+    "Enterprise-E",
+    "Fought in",
+    "Battle of Sector 001",
+    "Defending ship",
+    3
+  ],
+  [
+    "Borg Cube",
+    "Destroyed at",
+    "Battle of Sector 001",
+    "Assault ship",
+    2
+  ],
+  [
+    "Borg Sphere",
+    "Launched at",
+    "Battle of Sector 001",
+    "Time-travel escape",
+    2
+  ],
+  [
+    "Borg Queen",
+    "Commanded",
+    "Queen's Vessel",
+    "Flagship",
+    1
+  ],
+  [
+    "Seven of Nine",
+    "Member of",
+    "Borg Unimatrix Zero",
+    "Dream resistance",
+    1
+  ],
+  [
+    "Borg Collective",
+    "Fought against",
+    "Species 8472",
+    "Failed assimilation",
+    2
+  ],
+  [
+    "Borg Cooperative",
+    "Splinter group of",
+    "Borg Collective",
+    "Reformed drones",
+    1
+  ],
+  [
+    "Borg incursion of 2365",
+    "First contact with",
+    "Borg Cube",
+    "Encountered",
+    2
+  ],
+  [
+    "Borg transwarp hub",
+    "Connects to",
+    "Transwarp conduit",
+    "Tunnel network",
+    1
+  ],
+  [
+    "Romulan Star Empire",
+    "Subject world",
+    "Remus",
+    "Mining moon",
+    2
+  ],
+  [
+    "Romulus",
+    "Homeworld of",
+    "Romulans",
+    "Native species",
+    3
+  ],
+  [
+    "Remus",
+    "Homeworld of",
+    "Reman",
+    "Native species",
+    2
+  ],
+  [
+    "Romulan Star Empire",
+    "Intelligence arm",
+    "Tal Shiar",
+    "Secret police",
+    3
+  ],
+  [
+    "Romulan Star Empire",
+    "Border defined by",
+    "Neutral Zone (Romulan)",
+    "Separates",
+    2
+  ],
+  [
+    "Romulan Star Empire",
+    "Fought in",
+    "Earth-Romulan War",
+    "Belligerent",
+    2
+  ],
+  [
+    "Romulan Star Empire",
+    "Operates",
+    "Scimitar",
+    "Superweapon ship",
+    2
+  ],
+  [
+    "Enterprise-E",
+    "Defeated",
+    "Scimitar",
+    "Fought",
+    2
+  ],
+  [
+    "Romulan Star Empire",
+    "Operates",
+    "Romulan Bird-of-Prey",
+    "Classic warship",
+    2
+  ],
+  [
+    "Romulan Bird-of-Prey",
+    "Equipped with",
+    "Cloaking device",
+    "Stealth tech",
+    2
+  ],
+  [
+    "Romulan supernova",
+    "Destroyed",
+    "Romulus",
+    "Cataclysm at",
+    3
+  ],
+  [
+    "Spock",
+    "Led",
+    "Unification talks on Romulus",
+    "Diplomat in",
+    2
+  ],
+  [
+    "Unification talks on Romulus",
+    "Held on",
+    "Romulus",
+    "Site of",
+    2
+  ],
+  [
+    "Romulan opera",
+    "Cultural art of",
+    "Romulans",
+    "Tradition",
+    1
+  ],
+  [
+    "Qo'noS",
+    "Homeworld of",
+    "Klingons",
+    "Native species",
+    3
+  ],
+  [
+    "Klingon Empire",
+    "Governed by",
+    "Klingon High Council",
+    "Ruling body",
+    3
+  ],
+  [
+    "Klingon Empire",
+    "Military arm",
+    "Klingon Defense Force",
+    "Fleet of",
+    2
+  ],
+  [
+    "Gowron",
+    "Chancellor of",
+    "Klingon High Council",
+    "Led",
+    3
+  ],
+  [
+    "Worf",
+    "Slew in duel",
+    "Gowron",
+    "Killed by",
+    2
+  ],
+  [
+    "Worf",
+    "Joined",
+    "House of Martok",
+    "Member",
+    3
+  ],
+  [
+    "Gowron",
+    "Rival of",
+    "House of Duras",
+    "Opposed",
+    2
+  ],
+  [
+    "Gowron",
+    "Central figure in",
+    "Klingon civil war",
+    "Won",
+    2
+  ],
+  [
+    "House of Duras",
+    "Instigated",
+    "Klingon civil war",
+    "Rebel faction",
+    2
+  ],
+  [
+    "Khitomer massacre",
+    "Occurred on",
+    "Khitomer",
+    "Site of",
+    2
+  ],
+  [
+    "Camp Khitomer",
+    "Located on",
+    "Khitomer",
+    "Peace site on",
+    1
+  ],
+  [
+    "Khitomer peace conspiracy",
+    "Targeted",
+    "Klingon-Federation peace talks",
+    "Tried to sabotage",
+    2
+  ],
+  [
+    "Battle of Narendra III",
+    "Occurred at",
+    "Narendra III",
+    "Site of",
+    2
+  ],
+  [
+    "Battle of Narendra III",
+    "Improved ties with",
+    "Klingon Empire",
+    "Honor earned",
+    2
+  ],
+  [
+    "Klingon Empire",
+    "Fought in",
+    "Klingon invasion of Cardassia",
+    "Invader",
+    2
+  ],
+  [
+    "Bloodwine",
+    "Traditional drink of",
+    "Klingons",
+    "Favorite drink",
+    1
+  ],
+  [
+    "Gagh",
+    "Traditional dish of",
+    "Klingons",
+    "Delicacy",
+    1
+  ],
+  [
+    "Klingon opera",
+    "Cultural art of",
+    "Klingons",
+    "Tradition",
+    1
+  ],
+  [
+    "Klingon death howl",
+    "Funerary ritual of",
+    "Klingons",
+    "Tradition",
+    1
+  ],
+  [
+    "Cardassian Union",
+    "Capital world",
+    "Cardassia Prime",
+    "Seat of union",
+    3
+  ],
+  [
+    "Cardassia Prime",
+    "Homeworld of",
+    "Cardassians",
+    "Native species",
+    3
+  ],
+  [
+    "Cardassian Union",
+    "Intelligence arm",
+    "Obsidian Order",
+    "Secret police",
+    3
+  ],
+  [
+    "Cardassian Union",
+    "Operates",
+    "Cardassian Galor-class ship",
+    "Main warship",
+    2
+  ],
+  [
+    "Gul Dukat",
+    "Commander in",
+    "Cardassian Union",
+    "Notable officer",
+    3
+  ],
+  [
+    "Elim Garak",
+    "Former agent of",
+    "Obsidian Order",
+    "Exiled operative",
+    3
+  ],
+  [
+    "Damar",
+    "Led",
+    "Cardassian uprising",
+    "Rebellion leader",
+    2
+  ],
+  [
+    "Cardassian Union",
+    "Conducted",
+    "Bajoran occupation",
+    "Occupying power",
+    3
+  ],
+  [
+    "Cardassian Union",
+    "Allied with",
+    "Dominion",
+    "Member state",
+    2
+  ],
+  [
+    "Battle of Cardassia",
+    "Decisive battle at",
+    "Cardassia Prime",
+    "Site of",
+    2
+  ],
+  [
+    "Battle of Cardassia",
+    "Ended",
+    "Dominion War",
+    "Final battle",
+    2
+  ],
+  [
+    "Obsidian Order",
+    "Destroyed in",
+    "Battle of the Omarion Nebula",
+    "Ambushed at",
+    2
+  ],
+  [
+    "Tal Shiar",
+    "Destroyed in",
+    "Battle of the Omarion Nebula",
+    "Ambushed at",
+    2
+  ],
+  [
+    "Klingon invasion of Cardassia",
+    "Targeted",
+    "Cardassian Union",
+    "Invaded",
+    2
+  ],
+  [
+    "USS Galaxy",
+    "Lead ship of",
+    "Enterprise-D",
+    "Classmate of",
+    1
+  ],
+  [
+    "USS Sovereign",
+    "Lead ship of",
+    "Enterprise-E",
+    "Classmate of",
+    1
+  ],
+  [
+    "Benjamin Sisko",
+    "Son",
+    "Jake Sisko",
+    "Father",
+    3
+  ],
+  [
+    "Benjamin Sisko",
+    "Emissary to",
+    "Prophets",
+    "Chose as Emissary",
+    3
+  ],
+  [
+    "Benjamin Sisko",
+    "Fate at",
+    "Bajor’s Fire Caves",
+    "Final battle site",
+    3
+  ],
+  [
+    "Benjamin Sisko",
+    "Disappeared in",
+    "Sisko’s disappearance",
+    "Centered on",
+    2
+  ],
+  [
+    "Julian Bashir",
+    "Chief medical officer",
+    "Deep Space Nine",
+    "CMO",
+    3
+  ],
+  [
+    "Miles O'Brien",
+    "Chief of operations",
+    "Deep Space Nine",
+    "Operations chief",
+    3
+  ],
+  [
+    "Jadzia Dax",
+    "Science officer",
+    "Deep Space Nine",
+    "Science officer",
+    3
+  ],
+  [
+    "Ezri Dax",
+    "Counselor aboard",
+    "Deep Space Nine",
+    "Station counselor",
+    2
+  ],
+  [
+    "Worf",
+    "Strategic operations officer",
+    "Deep Space Nine",
+    "Strategic ops",
+    3
+  ],
+  [
+    "Odo",
+    "Chief of security",
+    "Deep Space Nine",
+    "Security chief",
+    3
+  ],
+  [
+    "Quark",
+    "Runs bar on",
+    "Deep Space Nine",
+    "Bar proprietor",
+    3
+  ],
+  [
+    "Nog",
+    "Worked for",
+    "Quark",
+    "Nephew",
+    2
+  ],
+  [
+    "Nog",
+    "Served on",
+    "Defiant (NX-74205)",
+    "Engineer",
+    2
+  ],
+  [
+    "Elim Garak",
+    "Tailor on",
+    "Deep Space Nine",
+    "Station tailor",
+    3
+  ],
+  [
+    "Jake Sisko",
+    "Lived on",
+    "Deep Space Nine",
+    "Resident",
+    2
+  ],
+  [
+    "Kira Nerys",
+    "Member of",
+    "Bajoran Resistance",
+    "Former fighter",
+    3
+  ],
+  [
+    "Kira Nerys",
+    "Commanded",
+    "Defiant (NX-74205)",
+    "Captain",
+    2
+  ],
+  [
+    "Worf",
+    "Served aboard",
+    "Defiant (NX-74205)",
+    "First officer",
+    2
+  ],
+  [
+    "Miles O'Brien",
+    "Chief engineer",
+    "Defiant (NX-74205)",
+    "Chief engineer",
+    2
+  ],
+  [
+    "Julian Bashir",
+    "Served aboard",
+    "Defiant (NX-74205)",
+    "Medical officer",
+    2
+  ],
+  [
+    "Jadzia Dax",
+    "Helmsman aboard",
+    "Defiant (NX-74205)",
+    "Helmsman",
+    2
+  ],
+  [
+    "Defiant (NX-74205)",
+    "Lead ship of",
+    "Defiant class",
+    "Class prototype",
+    2
+  ],
+  [
+    "Defiant (NCC-75633)",
+    "Successor to",
+    "Defiant (NX-74205)",
+    "Replaced by",
+    2
+  ],
+  [
+    "Runabout Rio Grande",
+    "Stationed at",
+    "Deep Space Nine",
+    "Assigned runabout",
+    2
+  ],
+  [
+    "Julian Bashir",
+    "Best friends with",
+    "Miles O'Brien",
+    "Best friends with",
+    2
+  ],
+  [
+    "Julian Bashir",
+    "Dines with",
+    "Elim Garak",
+    "Dines with",
+    2
+  ],
+  [
+    "Odo",
+    "In love with",
+    "Kira Nerys",
+    "Loved by",
+    3
+  ],
+  [
+    "Odo",
+    "Member of",
+    "Changelings",
+    "Species",
+    3
+  ],
+  [
+    "Quark",
+    "Rival of",
+    "Odo",
+    "Monitored by",
+    3
+  ],
+  [
+    "Quark",
+    "Member of",
+    "Ferengi",
+    "Species",
+    2
+  ],
+  [
+    "Nog",
+    "Member of",
+    "Ferengi",
+    "Species",
+    2
+  ],
+  [
+    "Kira Nerys",
+    "Member of",
+    "Bajorans",
+    "Species",
+    2
+  ],
+  [
+    "Elim Garak",
+    "Member of",
+    "Cardassians",
+    "Species",
+    2
+  ],
+  [
+    "Gul Dukat",
+    "Oversaw",
+    "Bajoran occupation",
+    "Prefect",
+    3
+  ],
+  [
+    "Gul Dukat",
+    "Rival of",
+    "Benjamin Sisko",
+    "Nemesis",
+    3
+  ],
+  [
+    "Gul Dukat",
+    "Confronted Sisko at",
+    "Bajor’s Fire Caves",
+    "Final duel site",
+    3
+  ],
+  [
+    "Gul Dukat",
+    "Allied with",
+    "Pah-wraith",
+    "Emissary",
+    2
+  ],
+  [
+    "Damar",
+    "Aide to",
+    "Gul Dukat",
+    "Served by",
+    2
+  ],
+  [
+    "Kai Winn",
+    "Led",
+    "Bajoran Vedek Assembly",
+    "Kai",
+    3
+  ],
+  [
+    "Kai Winn",
+    "Allied with",
+    "Gul Dukat",
+    "Co-conspirator",
+    2
+  ],
+  [
+    "Kai Winn",
+    "Allied with",
+    "Pah-wraith",
+    "Served by",
+    2
+  ],
+  [
+    "Kai Winn",
+    "Died at",
+    "Bajor’s Fire Caves",
+    "Death site",
+    2
+  ],
+  [
+    "Weyoun",
+    "Served",
+    "Dominion",
+    "Diplomat",
+    3
+  ],
+  [
+    "Weyoun",
+    "Member of",
+    "Vorta",
+    "Species",
+    3
+  ],
+  [
+    "Founders",
+    "Lead",
+    "Dominion",
+    "Rulers",
+    3
+  ],
+  [
+    "Founders",
+    "Are",
+    "Changelings",
+    "Alias",
+    3
+  ],
+  [
+    "Jem’Hadar",
+    "Soldiers of",
+    "Dominion",
+    "Military arm",
+    3
+  ],
+  [
+    "Jem’Hadar",
+    "Addicted to",
+    "Ketracel-white",
+    "Controls",
+    3
+  ],
+  [
+    "Vorta",
+    "Administrators of",
+    "Dominion",
+    "Subordinate race",
+    3
+  ],
+  [
+    "Dominion",
+    "Located in",
+    "Gamma Quadrant",
+    "Home quadrant",
+    3
+  ],
+  [
+    "Dominion",
+    "Fought in",
+    "Dominion War",
+    "Belligerent",
+    3
+  ],
+  [
+    "Cardassian Union",
+    "Fought in",
+    "Dominion War",
+    "Axis member",
+    3
+  ],
+  [
+    "Breen Confederacy",
+    "Allied with",
+    "Dominion",
+    "Late-war ally",
+    2
+  ],
+  [
+    "Bajor",
+    "Homeworld of",
+    "Bajorans",
+    "Native species",
+    3
+  ],
+  [
+    "Bajor",
+    "Suffered",
+    "Bajoran occupation",
+    "Occupied world",
+    3
+  ],
+  [
+    "Bajor",
+    "Site of",
+    "Bajor’s Fire Caves",
+    "Located on",
+    2
+  ],
+  [
+    "Bajoran Resistance",
+    "Opposed",
+    "Bajoran occupation",
+    "Resisted by",
+    2
+  ],
+  [
+    "Discovery of the Bajoran wormhole",
+    "Found",
+    "Bajoran wormhole",
+    "Discovered in",
+    2
+  ],
+  [
+    "Orb of the Prophets",
+    "Artifact of",
+    "Prophets",
+    "Created by",
+    2
+  ],
+  [
+    "Pah-wraith",
+    "Enemies of",
+    "Prophets",
+    "Enemies of",
+    3
+  ],
+  [
+    "First Battle of Deep Space 9",
+    "Part of",
+    "Dominion War",
+    "Opening battle",
+    2
+  ],
+  [
+    "Second Battle of Deep Space 9",
+    "Part of",
+    "Dominion War",
+    "Major battle",
+    2
+  ],
+  [
+    "Battle of Chin’toka",
+    "Part of",
+    "Dominion War",
+    "Major battle",
+    2
+  ],
+  [
+    "Gowron",
+    "Led",
+    "Dominion War",
+    "Klingon chancellor",
+    1
+  ],
+  [
+    "Badlands",
+    "Hideout of",
+    "Maquis",
+    "Base region",
+    3
+  ],
+  [
+    "Maquis",
+    "Led",
+    "Maquis uprising",
+    "Rebellion",
+    2
+  ],
+  [
+    "Ferengi Alliance",
+    "Homeworld",
+    "Ferenginar",
+    "Capital",
+    2
+  ],
+  [
+    "Chakotay",
+    "First officer aboard",
+    "Voyager",
+    "First officer",
+    3
+  ],
+  [
+    "Chakotay",
+    "Former member",
+    "Maquis",
+    "Cell leader",
+    2
+  ],
+  [
+    "Tuvok",
+    "Tactical officer aboard",
+    "Voyager",
+    "Security chief",
+    3
+  ],
+  [
+    "B'Elanna Torres",
+    "Chief engineer aboard",
+    "Voyager",
+    "Chief engineer",
+    3
+  ],
+  [
+    "B'Elanna Torres",
+    "Former member",
+    "Maquis",
+    "Engineer",
+    2
+  ],
+  [
+    "B'Elanna Torres",
+    "Married to",
+    "Tom Paris",
+    "Married to",
+    3
+  ],
+  [
+    "Tom Paris",
+    "Helmsman aboard",
+    "Voyager",
+    "Chief helmsman",
+    3
+  ],
+  [
+    "Tom Paris",
+    "Designed",
+    "Delta Flyer",
+    "Designer",
+    2
+  ],
+  [
+    "Harry Kim",
+    "Operations officer aboard",
+    "Voyager",
+    "Ops officer",
+    3
+  ],
+  [
+    "The Doctor",
+    "Chief medical officer",
+    "Voyager",
+    "EMH",
+    3
+  ],
+  [
+    "Neelix",
+    "Cook and guide",
+    "Voyager",
+    "Morale officer",
+    3
+  ],
+  [
+    "Neelix",
+    "Native of",
+    "Talax",
+    "Homeworld",
+    2
+  ],
+  [
+    "Neelix",
+    "Member of",
+    "Talaxians",
+    "Species",
+    2
+  ],
+  [
+    "Kes",
+    "Served aboard",
+    "Voyager",
+    "Medical assistant",
+    2
+  ],
+  [
+    "Kes",
+    "Member of",
+    "Ocampans",
+    "Species",
+    2
+  ],
+  [
+    "Seven of Nine",
+    "Served aboard",
+    "Voyager",
+    "Astrometrics",
+    3
+  ],
+  [
+    "Seven of Nine",
+    "Worked in",
+    "Astrometrics lab",
+    "Primary workstation",
+    2
+  ],
+  [
+    "Delta Flyer",
+    "Shuttlecraft of",
+    "Voyager",
+    "Auxiliary craft",
+    2
+  ],
+  [
+    "Caretaker's Array",
+    "Caused",
+    "Voyager’s displacement",
+    "Mechanism",
+    3
+  ],
+  [
+    "Voyager’s displacement",
+    "Stranded",
+    "Voyager",
+    "Displacement event",
+    3
+  ],
+  [
+    "Voyager’s return",
+    "Brought home",
+    "Voyager",
+    "Homecoming",
+    3
+  ],
+  [
+    "Borg transwarp hub",
+    "Used in",
+    "Voyager’s return",
+    "Return route",
+    2
+  ],
+  [
+    "Talax",
+    "Homeworld of",
+    "Talaxians",
+    "Native species",
+    2
+  ],
+  [
+    "Kazon",
+    "Organized into",
+    "Kazon sects",
+    "Factional structure",
+    2
+  ],
+  [
+    "Kazon",
+    "Inhabited",
+    "Delta Quadrant",
+    "Native region",
+    2
+  ],
+  [
+    "Hirogen",
+    "Organized into",
+    "Hirogen hunting packs",
+    "Social structure",
+    2
+  ],
+  [
+    "Hirogen",
+    "Inhabited",
+    "Delta Quadrant",
+    "Native region",
+    2
+  ],
+  [
+    "Krenim Time Ship",
+    "Operated by",
+    "Krenim",
+    "Temporal weapon",
+    3
+  ],
+  [
+    "Krenim Time Ship",
+    "Caused",
+    "Krenim temporal crisis",
+    "Instrument",
+    2
+  ],
+  [
+    "Borg Unimatrix Zero",
+    "Hidden realm in",
+    "Borg Collective",
+    "Sub-collective",
+    2
+  ],
+  [
+    "Voyager-J",
+    "Legacy of",
+    "Voyager",
+    "32nd-c. successor",
+    2
+  ],
+  [
+    "USS Equinox",
+    "Stranded in",
+    "Delta Quadrant",
+    "Lost ship",
+    2
+  ],
+  [
+    "Beckett Mariner",
+    "Served aboard",
+    "Cerritos",
+    "Ensign / Lt. j.g.",
+    3
+  ],
+  [
+    "Beckett Mariner",
+    "Daughter of",
+    "Carol Freeman",
+    "Mother of",
+    3
+  ],
+  [
+    "Brad Boimler",
+    "Served aboard",
+    "Cerritos",
+    "Ensign / Lt. j.g.",
+    3
+  ],
+  [
+    "D'Vana Tendi",
+    "Served aboard",
+    "Cerritos",
+    "Medical / Science",
+    3
+  ],
+  [
+    "Sam Rutherford",
+    "Served aboard",
+    "Cerritos",
+    "Engineer",
+    3
+  ],
+  [
+    "Jack Ransom",
+    "First officer aboard",
+    "Cerritos",
+    "First officer",
+    3
+  ],
+  [
+    "T'Ana",
+    "Chief medical officer",
+    "Cerritos",
+    "CMO",
+    2
+  ],
+  [
+    "Dal R'El",
+    "Captain of",
+    "Protostar",
+    "Commanded",
+    3
+  ],
+  [
+    "Gwyn",
+    "First officer aboard",
+    "Protostar",
+    "First officer",
+    3
+  ],
+  [
+    "Jankom Pog",
+    "Chief engineer aboard",
+    "Protostar",
+    "Chief engineer",
+    2
+  ],
+  [
+    "Rok-Tahk",
+    "Science officer aboard",
+    "Protostar",
+    "Science officer",
+    2
+  ],
+  [
+    "Zero",
+    "Navigator aboard",
+    "Protostar",
+    "Navigator",
+    2
+  ],
+  [
+    "Murf",
+    "Served aboard",
+    "Protostar",
+    "Mascot / security",
+    2
+  ],
+  [
+    "Hologram Janeway",
+    "Training hologram on",
+    "Protostar",
+    "Holographic mentor",
+    3
+  ],
+  [
+    "Hologram Janeway",
+    "Modeled after",
+    "Kathryn Janeway",
+    "Template for",
+    3
+  ]
+]

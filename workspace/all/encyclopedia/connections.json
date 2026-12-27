@@ -1,0 +1,21 @@
+[
+  ["James T. Kirk", "Spock", "Leonard McCoy", "Enterprise (NCC-1701)"],
+  ["Christopher Pike", "Una Chin-Riley", "Spock", "Enterprise (NCC-1701, Pike)", "Talos IV"],
+  ["Jean-Luc Picard", "William Riker", "Data", "Beverly Crusher", "Enterprise-D"],
+  ["Benjamin Sisko", "Kira Nerys", "Odo", "Deep Space Nine", "Bajor"],
+  ["Kathryn Janeway", "Chakotay", "Seven of Nine", "Voyager", "Delta Quadrant"],
+  ["Jonathan Archer", "T'Pol", "Enterprise (NX-01)", "Federation founding", "Xindi crisis"],
+  ["Carol Freeman", "Beckett Mariner", "Brad Boimler", "Cerritos"],
+  ["Michael Burnham", "Saru", "Discovery", "Spore drive", "Burn"],
+  [["Wolf 359", "Events"], "Borg Cube", "Borg Collective", "Jean-Luc Picard", "Benjamin Sisko"],
+  ["Dominion War", "Deep Space Nine", "Bajoran wormhole", "Dominion", "Defiant (NX-74205)"],
+  ["Earth’s First Contact", "Zefram Cochrane", "Phoenix", "Earth", "Vulcan"],
+  ["Khitomer massacre", "Worf", "Camp Khitomer", "Klingon Empire", "Romulan Star Empire"],
+  ["Klingon-Federation peace talks", "Praxis explosion", "Klingon Empire", "Khitomer"],
+  ["Khan’s exile", "Khan Noonien Singh", "Ceti Alpha V", "Mutara Nebula", "Genesis Device"],
+  ["Mars attack", "Mars", "Utopia Planitia", "Federation synth ban"],
+  ["Voyager’s displacement", "Caretaker's Array", "Voyager", "Maquis", "Delta Quadrant"],
+  ["Voyager’s return", "Voyager", "Transwarp conduit", "Borg Collective"],
+  ["Frontier Day", "Enterprise-F", "Borg Collective", "Enterprise-G"],
+  ["Romulan supernova", "Romulus", "Spock", "Kelvin timeline divergence"]
+]
